@@ -1,0 +1,1304 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="從異鄉，到家鄉：華新街移民文化的保存與傳承。網頁敘事專題。">
+<title>從異鄉，到家鄉</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@600;900&family=Noto+Sans+TC:wght@400;500;700&family=LXGW+WenKai+TC&display=swap">
+<style>[hidden]{display:none!important}body{margin:0}img{max-width:100%}</style>
+<style>
+/* Layout: a vertical "street" — hero of hanging shop signs, then chapters that alternate inside/outside the street */
+:root{
+  --bg:#f6f3ef; --paper:#fffdfa; --fg:#221b18; --muted:#6d625c; --line:#e3dbd3;
+  --red:#c8341f; --jade:#1d6b55; --gold:#e2a62b; --signtext:#fff6e6; --soft:#f9e3dc; --jsoft:#dcefe7;
+  --display:"Noto Serif TC","Songti TC",serif;
+  --body:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;
+  --hand:"LXGW WenKai TC","Kaiti TC",serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#171311; --paper:#211b18; --fg:#f2ebe5; --muted:#b0a39b; --line:#3a302b;
+  --red:#e2553f; --jade:#3fa588; --gold:#f0bb4c; --signtext:#fff6e6; --soft:#3a221c; --jsoft:#16302a; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#171311; --paper:#211b18; --fg:#f2ebe5; --muted:#b0a39b; --line:#3a302b;
+  --red:#e2553f; --jade:#3fa588; --gold:#f0bb4c; --signtext:#fff6e6; --soft:#3a221c; --jsoft:#16302a; color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--fg);font-family:var(--body);font-size:16px;line-height:1.85;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+.wrap{max-width:1040px;margin:0 auto}
+h1,h2,h3{font-family:var(--display);text-wrap:balance;line-height:1.3;margin:0}
+p{margin:0}
+.eyebrow{font-size:13px;letter-spacing:.18em;color:var(--red);font-weight:700}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+
+/* nav */
+nav.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--bg);border-bottom:1px solid var(--line)}
+nav.top .wrap{display:flex;gap:6px 18px;align-items:center;flex-wrap:wrap;padding-block:10px}
+nav.top .brand{font-family:var(--display);font-weight:900;margin-right:auto}
+nav.top a{color:var(--fg);text-decoration:none;font-size:14px;padding:4px 2px;border-bottom:2px solid transparent}
+nav.top a:hover{border-color:var(--red)}
+.sound{border:1px solid var(--line);background:var(--paper);color:var(--fg);border-radius:999px;padding:3px 12px;font-size:13px}
+.sound[aria-pressed="true"]{background:var(--jade);color:#fff;border-color:var(--jade)}
+
+/* hero */
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding-block:56px 40px}
+.hero h1{font-size:clamp(40px,7vw,76px);font-weight:900;letter-spacing:.04em}
+.hero .sub{font-family:var(--display);font-size:clamp(20px,3vw,28px);color:var(--red);margin-top:6px}
+.hero .q{font-family:var(--hand);font-size:clamp(20px,2.6vw,26px);margin-top:28px;padding-left:16px;border-left:4px solid var(--gold);max-width:30ch}
+.hero .by{color:var(--muted);font-size:14px;margin-top:22px}
+.hero .cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+.btn{border:none;border-radius:6px;padding:10px 18px;font-weight:700;text-decoration:none;display:inline-block}
+.btn.red{background:var(--red);color:#fff}
+.btn.ghost{background:transparent;color:var(--fg);border:1.5px solid var(--fg)}
+.signs{display:flex;gap:12px;justify-content:center;align-items:flex-start;height:360px;position:relative}
+.signs::before{content:"";position:absolute;left:0;right:0;top:10px;height:3px;background:var(--fg);opacity:.8}
+.sign{writing-mode:vertical-rl;font-family:var(--display);font-weight:900;color:var(--signtext);
+  font-size:26px;letter-spacing:.12em;padding:18px 10px;border-radius:3px;position:relative;margin-top:22px;
+  box-shadow:inset 0 0 0 3px rgba(255,255,255,.18);transform-origin:top center;animation:sway 6s ease-in-out infinite}
+.sign::before{content:"";position:absolute;top:-12px;left:50%;width:2px;height:12px;background:var(--fg)}
+.sign small{font-family:var(--body);font-weight:500;font-size:12px;letter-spacing:0;opacity:.85;margin-top:10px}
+.sign:nth-child(1){background:var(--red);animation-delay:-1s}
+.sign:nth-child(2){background:var(--jade);margin-top:40px;animation-delay:-3s}
+.sign:nth-child(3){background:var(--gold);color:#3a2408;animation-delay:-2s}
+.sign:nth-child(4){background:var(--red);margin-top:32px;animation-delay:-4s}
+.sign:nth-child(5){background:var(--jade);animation-delay:-.5s}
+@keyframes sway{0%,100%{transform:rotate(-1.2deg)}50%{transform:rotate(1.2deg)}}
+@media (prefers-reduced-motion:reduce){.sign{animation:none}html{scroll-behavior:auto}}
+
+section.ch{padding-block:64px;border-top:1px solid var(--line)}
+.chhead{display:flex;gap:16px;align-items:baseline;margin-bottom:28px;flex-wrap:wrap}
+.chhead h2{font-size:clamp(28px,4vw,40px);font-weight:900}
+.chhead .eyebrow{min-width:5em}
+.lead{max-width:62ch;font-size:17px}
+.note{font-size:13px;color:var(--muted)}
+.tag{display:inline-block;font-size:12px;border-radius:4px;padding:0 7px;background:var(--soft);color:var(--red);font-weight:700;line-height:1.8;vertical-align:middle}
+
+/* intro */
+.intro{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.issues{display:grid;gap:18px}
+.issue{display:grid;grid-template-columns:auto 1fr;gap:4px 14px}
+.issue b{font-family:var(--display);font-size:20px;grid-column:2}
+.issue span{grid-column:2;color:var(--muted)}
+.issue i{grid-row:1/3;width:10px;border-radius:2px}
+.foods{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.foods button{display:inline-flex;align-items:center;justify-content:center;gap:6px;border:1.5px solid var(--line);border-radius:999px;padding:8px 16px;font-size:15px;line-height:1;background:var(--paper);color:var(--fg);font-weight:500;transition:border-color .2s,background .2s,transform .2s}
+.foods button::after{content:"↗";font-size:12px;color:var(--red)}
+.foods button:hover{border-color:var(--red);background:var(--soft);transform:translateY(-2px)}
+.kwbox{position:fixed;inset:0;z-index:30;background:rgba(15,10,8,.6);display:grid;place-items:center;padding:max(20px,env(safe-area-inset-top,0px)) max(16px,env(safe-area-inset-right,0px)) max(20px,env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px));animation:fadeup .25s ease both}
+.kwcard{position:relative;background:var(--paper);color:var(--fg);border-radius:12px;max-width:760px;width:100%;max-height:100%;overflow:auto;display:grid;grid-template-columns:1fr 1fr}
+.kw-img svg{display:block;width:100%;height:100%;min-height:220px;object-fit:cover}
+.kw-txt{padding:24px;display:grid;gap:10px;align-content:start;min-width:0}
+.kw-txt h3{font-size:30px;font-weight:900}
+.kw-txt p{line-height:1.85}
+.kwclose{position:absolute;top:8px;right:10px;background:var(--paper);border:none;color:var(--fg);font-size:28px;line-height:1;width:36px;height:36px;border-radius:50%;z-index:1}
+@media (max-width:640px){.kwcard{grid-template-columns:1fr}.kw-img svg{min-height:0}}
+
+/* inside / outside */
+.toggle{display:inline-flex;border:1.5px solid var(--fg);border-radius:999px;padding:3px;margin-bottom:24px}
+.toggle button{border:none;background:transparent;color:var(--fg);padding:6px 20px;border-radius:999px;font-weight:700}
+.toggle button[aria-pressed="true"]{background:var(--fg);color:var(--bg)}
+.lens{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.lens article{background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:20px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.lens h3{font-size:20px}
+.lens .view{font-family:var(--hand);font-size:18px;line-height:1.7;transition:opacity .25s}
+.lens .who{font-size:13px;color:var(--muted);margin-top:auto}
+.lens[data-mode="in"] article{border-top:4px solid var(--jade)}
+.lens[data-mode="out"] article{border-top:4px solid var(--red)}
+
+/* timeline */
+.tl{position:relative;display:grid;gap:22px;padding-left:28px}
+.tl::before{content:"";position:absolute;left:8px;top:6px;bottom:6px;width:2px;background:var(--line)}
+.tl li{list-style:none;position:relative;display:grid;grid-template-columns:7.5em 1fr;gap:4px 18px}
+.tl li::before{content:"";position:absolute;left:-26px;top:9px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--red)}
+.tl time{font-family:var(--display);font-weight:900;font-size:18px;font-variant-numeric:tabular-nums}
+.tl .home{grid-column:2;font-family:var(--hand);color:var(--jade);font-size:16px}
+.tl ul{margin:0;padding:0}
+
+/* people */
+.people{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.person{background:var(--paper);border:1px solid var(--line);border-radius:8px;overflow:hidden;min-width:0}
+.person .face{height:110px;display:flex;align-items:flex-end;padding:14px 18px;color:#fff;font-family:var(--display);font-size:22px;font-weight:900}
+.person .txt{padding:16px 18px 20px;display:grid;gap:10px}
+.person blockquote{margin:0;font-family:var(--hand);font-size:18px;line-height:1.7}
+
+/* map */
+.mapgrid{display:grid;grid-template-columns:1.3fr 1fr;gap:24px;align-items:start}
+.mapbox{background:var(--paper);border:1px solid var(--line);border-radius:8px;overflow-x:auto}
+.mapbox svg{display:block;width:100%;min-width:480px;height:auto}
+.pin{cursor:pointer}
+.pin circle{fill:var(--red);stroke:var(--paper);stroke-width:3;transition:r .2s}
+.pin.on circle{fill:var(--jade)}
+.pin:hover circle,.pin:focus circle{r:13}
+.pin text{fill:var(--fg);font-size:13px;font-family:var(--body);font-weight:700}
+.card{background:var(--paper);border:1px solid var(--line);border-left:5px solid var(--jade);border-radius:8px;padding:22px;display:grid;gap:12px;min-width:0}
+.card h3{font-size:22px}
+.card blockquote{margin:0;font-family:var(--hand);font-size:19px;line-height:1.7}
+.audio{display:flex;gap:10px;align-items:center;font-size:13px;color:var(--muted);border:1px dashed var(--line);border-radius:6px;padding:8px 12px}
+.audio b{color:var(--fg)}
+
+/* rpg */
+.rpg{background:var(--fg);color:var(--bg);border-radius:10px;padding:clamp(20px,4vw,40px);display:grid;gap:18px}
+.rpg .bar{display:flex;gap:16px;flex-wrap:wrap;align-items:center;font-size:14px;opacity:.9}
+.meter{flex:1;min-width:140px;height:8px;background:rgba(127,127,127,.35);border-radius:4px;overflow:hidden}
+.meter i{display:block;height:100%;background:var(--gold);transition:width .4s}
+.rpg .scene{font-family:var(--hand);font-size:clamp(18px,2.2vw,22px);line-height:1.8;max-width:60ch;min-height:6em}
+.rpg .place{font-size:13px;letter-spacing:.15em;color:var(--gold);font-weight:700}
+.choices{display:grid;gap:10px;max-width:640px}
+.choices button{text-align:left;background:transparent;color:var(--bg);border:1.5px solid rgba(127,127,127,.6);border-radius:6px;padding:10px 14px;line-height:1.6}
+.choices button:hover{border-color:var(--gold);background:rgba(226,166,43,.12)}
+.roles{display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:640px}
+.roles button{background:transparent;color:var(--bg);border:1.5px solid rgba(127,127,127,.6);border-radius:8px;padding:16px;text-align:left}
+.roles button b{display:block;font-family:var(--display);font-size:20px}
+.roles button:hover{border-color:var(--gold)}
+.fact{font-size:14px;border-top:1px solid rgba(127,127,127,.4);padding-top:12px;opacity:.85;max-width:62ch}
+
+/* takeaway */
+.take{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.take div{padding:20px 0;border-top:3px solid var(--fg)}
+.take b{font-family:var(--display);font-size:24px;display:block;margin-bottom:6px}
+footer{padding-block:40px 60px;border-top:1px solid var(--line);color:var(--muted);font-size:14px;display:grid;gap:8px}
+footer a{color:var(--fg)}
+
+
+/* ===== 街的一天：捲動敘事 ===== */
+.day{display:grid;grid-template-columns:1.35fr .65fr;gap:32px;align-items:start}
+.stage{position:sticky;top:calc(env(safe-area-inset-top,0px) + 64px);border-radius:10px;overflow:hidden;border:1px solid var(--line);background:#9ccfe8}
+#streetsvg{transition:filter 1.4s}
+#streetsvg .tr{transition:opacity 1.1s}
+#streetsvg .win{transition:filter 1.2s}
+#streetsvg #sun{transition:cx 1.6s,cy 1.6s,fill 1.4s}
+#streetsvg stop{transition:stop-color 1.4s}
+#streetsvg .clouds{transition:opacity 1.2s}
+#streetsvg .cloud{animation:cloudmove 40s linear infinite alternate}#streetsvg .c1{animation-duration:55s}#streetsvg .c2{animation-duration:48s;animation-direction:alternate-reverse}
+@keyframes cloudmove{to{translate:120px 0}}
+#streetsvg .smoke{animation:smk 3.4s ease-in infinite;transform-box:fill-box;transform-origin:center}#streetsvg .s2{animation-delay:-1.7s}
+@keyframes smk{0%{opacity:0;transform:translate(0,0) scale(.6)}30%{opacity:.8}100%{opacity:0;transform:translate(14px,-40px) scale(2)}}
+#streetsvg .fig{transition:transform 1.4s cubic-bezier(.4,0,.2,1),opacity .9s}
+#streetsvg .body{animation:walkbob .9s ease-in-out infinite alternate}
+@keyframes walkbob{to{translate:0 -2px}}
+#streetsvg .halo{animation:halo 2.2s ease-in-out infinite alternate}
+@keyframes halo{from{opacity:.5}to{opacity:1}}
+.stage .hud{left:12px;right:12px}
+.stage svg{display:block;width:100%;height:auto}
+.stage .hud{position:absolute;left:12px;right:12px;bottom:10px;display:flex;gap:10px;flex-wrap:wrap;font-size:13px;font-weight:700}
+.hud span{background:rgba(0,0,0,.55);color:#fff;border-radius:999px;padding:2px 12px;font-variant-numeric:tabular-nums}
+.hud .r b{color:#7fe0bd}.hud .t b{color:#ff9b88}
+.steps{display:grid;gap:55vh;padding-block:10vh 30vh}
+.step{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:22px;opacity:.35;transition:opacity .4s,transform .4s,border-color .4s}
+.step.on{opacity:1;transform:scale(1.03);border-color:var(--red)}
+.step time{font-family:var(--display);font-weight:900;font-size:34px;color:var(--red);font-variant-numeric:tabular-nums;display:block;line-height:1.2}
+.step p{font-family:var(--hand);font-size:19px;line-height:1.75;margin-top:6px}
+.sky{transition:fill 1.4s}
+.sun{transition:transform 1.6s cubic-bezier(.4,0,.2,1),fill 1.4s}
+.win,.lamp{transition:opacity 1s}
+.fig{transition:transform 1.4s cubic-bezier(.4,0,.2,1),opacity .9s}
+.lantern{transition:opacity 1s}
+.flash{opacity:0}
+.stage[data-s="2"] .flash{animation:flash 1.3s infinite}
+@keyframes flash{0%,80%,100%{opacity:0}85%{opacity:1}}
+.stage[data-s="3"] .lantern{animation:glow 2s ease-in-out infinite alternate}
+@keyframes glow{from{filter:none}to{filter:drop-shadow(0 0 6px #ffb347)}}
+.clock{font-family:var(--display);font-weight:900;fill:#fff;font-size:30px}
+/* 遷徙路線 */
+.route{background:var(--paper);border:1px solid var(--line);border-radius:10px;margin-bottom:34px;overflow:hidden}
+.route svg{display:block;width:100%;height:auto}
+.route .arc{fill:none;stroke-width:3;stroke-linecap:round;stroke-dasharray:900;stroke-dashoffset:0}
+.route.play .arc{animation:draw 2.4s cubic-bezier(.4,0,.2,1) both}
+.route.play .arc:nth-of-type(2){animation-delay:.6s}.route.play .arc:nth-of-type(3){animation-delay:1.2s}
+@keyframes draw{from{stroke-dashoffset:900}to{stroke-dashoffset:0}}
+.route .dotland circle{fill:var(--line)}
+.route text{font-family:var(--body);fill:var(--fg)}
+.route .city{fill:var(--red)}
+.route .pulse{fill:none;stroke:var(--red);stroke-width:2;animation:ping2 2s ease-out infinite}
+@keyframes ping2{from{r:6;opacity:.9}to{r:26;opacity:0}}
+/* 視角切換的整片顏色擦拭 */
+#lens{position:relative;overflow:hidden;isolation:isolate;transition:background .1s}
+#lens .wipe{position:absolute;inset:0;z-index:-1;clip-path:circle(0 at 50% 0);pointer-events:none}
+#lens .wipe.go{animation:wipe .9s cubic-bezier(.6,0,.2,1) forwards}
+@keyframes wipe{to{clip-path:circle(150% at 50% 0)}}
+#lens .bigword{position:absolute;right:-.1em;bottom:-.25em;font-family:var(--display);font-weight:900;font-size:clamp(120px,22vw,260px);line-height:1;opacity:.08;z-index:-1;pointer-events:none;transition:transform .8s cubic-bezier(.2,.8,.2,1)}
+#lens.flipping .bigword{transform:translateY(30%) rotate(-6deg)}
+/* 巨大字帶 */
+.giant{overflow:hidden;margin-inline:calc(-1*max(16px,env(safe-area-inset-left,0px)));padding-block:10px}
+.giant div{white-space:nowrap;font-family:var(--display);font-weight:900;font-size:clamp(64px,12vw,150px);line-height:1.1;color:transparent;-webkit-text-stroke:2px var(--red);width:max-content}
+.giant div+div{-webkit-text-stroke-color:var(--jade)}
+@supports (animation-timeline:view()){
+  .giant div{animation:slideL linear both;animation-timeline:view()}
+  .giant div+div{animation-name:slideR}
+  @keyframes slideL{from{transform:translateX(0)}to{transform:translateX(-35%)}}
+  @keyframes slideR{from{transform:translateX(-35%)}to{transform:translateX(0)}}
+}
+@media (max-width:820px){
+  .day{grid-template-columns:1fr}
+  .stage{top:calc(env(safe-area-inset-top,0px) + 92px);z-index:2}
+  .steps{gap:45vh;padding-block:20vh 30vh;position:relative;z-index:3}
+  .step time{font-size:26px}
+}
+
+
+/* ===== 成為緬甸街華僑：互動體驗 ===== */
+.game{--gbg:#1d1714;--gfg:#f4ece4;--gmuted:#b9aaa0;--gpanel:rgba(255,255,255,.06);--gline:rgba(255,255,255,.14);
+  background:var(--gbg);color:var(--gfg);border-radius:12px;padding:clamp(14px,2.5vw,24px);position:relative;overflow:hidden}
+.game .gmuted{color:var(--gmuted);font-size:13px}
+.pick h3{font-size:clamp(22px,3vw,30px);color:var(--gfg)}
+.pickgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:16px}
+.rolecard{background:var(--gpanel);border:1.5px solid var(--gline);border-radius:10px;padding:14px;color:var(--gfg);text-align:left;display:grid;gap:6px;justify-items:start;
+  transition:transform .2s,border-color .2s,background .2s;animation:fadeup .5s ease both}
+.rolecard:nth-child(2){animation-delay:.08s}.rolecard:nth-child(3){animation-delay:.16s}.rolecard:nth-child(4){animation-delay:.24s}
+.rolecard:hover{transform:translateY(-6px);border-color:var(--gold);background:rgba(226,166,43,.1)}
+.rolecard b{font-family:var(--display);font-size:22px}
+.rolecard .tagline{font-family:var(--hand);font-size:16px;line-height:1.6}
+.rolecard .done{font-size:12px;color:var(--gold)}
+.cardshelf{margin-top:20px;display:grid;gap:8px}
+.shelf{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:6px}
+.mem{aspect-ratio:3/4;border-radius:5px;border:1.5px dashed var(--gline);display:grid;place-items:center;font-size:11px;text-align:center;padding:3px;line-height:1.3;color:var(--gmuted)}
+.mem.got{border-style:solid;color:#2b1d10;font-weight:700;font-family:var(--hand);font-size:12px}
+.mem.new{animation:cardin .8s cubic-bezier(.3,1.6,.5,1)}
+@keyframes cardin{from{transform:rotateY(180deg) scale(.4)}to{transform:none}}
+.play{display:grid;grid-template-columns:220px minmax(0,1fr) 220px;gap:14px}
+.gp{background:var(--gpanel);border:1px solid var(--gline);border-radius:10px;padding:14px;min-width:0}
+.gp h4{margin:0 0 8px;font-size:12px;letter-spacing:.15em;color:var(--gold)}
+.idcard{display:grid;gap:8px}
+.idcard .nm{font-family:var(--display);font-size:22px;font-weight:900}
+.idcard dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:2px 10px;font-size:13px}
+.idcard dt{color:var(--gmuted)}.idcard dd{margin:0}
+.stat{display:grid;grid-template-columns:4.5em 1fr 2em;gap:8px;align-items:center;font-size:13px;margin-top:6px;font-variant-numeric:tabular-nums}
+.stat .m{height:8px;background:rgba(255,255,255,.12);border-radius:4px;overflow:hidden}
+.stat .m i{display:block;height:100%;border-radius:4px;transition:width .6s cubic-bezier(.3,1.4,.5,1)}
+.lifeline{display:flex;gap:4px;margin-top:10px;flex-wrap:wrap}
+.lifeline span{width:14px;height:14px;border-radius:3px;background:rgba(255,255,255,.12)}
+.lifeline span.past{background:var(--jade)}.lifeline span.now{background:var(--gold);animation:pulse 1.2s infinite}
+@keyframes pulse{50%{transform:scale(1.3)}}
+.banner{border-radius:8px;overflow:hidden;position:relative}
+.banner svg{display:block;width:100%;height:auto}
+.banner .cloud{animation:drift 30s linear infinite}
+@keyframes drift{from{transform:translateX(-120px)}to{transform:translateX(720px)}}
+.banner .me{animation:bob 2.4s ease-in-out infinite}
+.banner .other{animation:bob 2.4s ease-in-out -1.2s infinite}
+@keyframes bob{50%{transform:translateY(-4px)}}
+.when{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;margin-top:12px}
+.when b{font-family:var(--display);font-size:26px;color:var(--gold);font-variant-numeric:tabular-nums}
+.when span{font-size:14px;color:var(--gmuted)}
+.gscene{font-family:var(--hand);font-size:clamp(18px,2vw,21px);line-height:1.8;margin-top:8px;min-height:3.6em}
+.say{display:grid;grid-template-columns:44px 1fr;gap:10px;align-items:start;margin-top:12px;animation:fadeup .5s .3s ease both}
+.say .bub{background:var(--gfg);color:var(--gbg);border-radius:4px 12px 12px 12px;padding:8px 12px;font-family:var(--hand);font-size:17px;line-height:1.6}
+.say .who{font-size:12px;font-weight:700;color:var(--gold);display:block;font-family:var(--body)}
+.gfact{margin-top:12px;font-size:13px;line-height:1.7;border-left:3px solid var(--jade);padding:4px 10px;color:var(--gmuted)}
+.gfact b{color:var(--gfg)}
+.gchoices{display:grid;gap:8px;margin-top:16px}
+.gchoices button{text-align:left;background:transparent;color:var(--gfg);border:1.5px solid var(--gline);border-radius:8px;padding:10px 14px;line-height:1.6;
+  transition:transform .15s,border-color .15s,background .15s;animation:fadeup .4s ease both}
+.gchoices button:nth-child(2){animation-delay:.08s}.gchoices button:nth-child(3){animation-delay:.16s}
+.gchoices button:hover{transform:translateX(6px);border-color:var(--gold);background:rgba(226,166,43,.1)}
+.gchoices button small{display:block;color:var(--gmuted);font-size:12px}
+.log{display:grid;gap:8px;max-height:340px;overflow:auto;font-size:13px;line-height:1.5}
+.log div{display:grid;grid-template-columns:3.2em 1fr;gap:6px;animation:fadeup .4s ease both}
+.log time{color:var(--gold);font-variant-numeric:tabular-nums;font-weight:700}
+.minicards{display:flex;flex-wrap:wrap;gap:6px}
+.minicards span{font-family:var(--hand);font-size:13px;color:#2b1d10;border-radius:4px;padding:2px 8px;font-weight:700}
+.toast{position:absolute;left:50%;top:18px;translate:-50% 0;background:var(--gold);color:#2b1d10;font-weight:700;border-radius:999px;padding:4px 14px;font-size:14px;pointer-events:none;z-index:5;animation:toast 1.8s ease forwards;white-space:nowrap}
+@keyframes toast{0%{opacity:0;transform:translateY(10px)}15%,75%{opacity:1;transform:none}100%{opacity:0;transform:translateY(-14px)}}
+.ending h3{font-size:clamp(24px,3vw,32px);color:var(--gold);margin-top:6px}
+.cross{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:10px}
+.cross button{background:var(--gpanel);border:1.5px solid var(--gline);border-radius:10px;padding:12px;color:var(--gfg);text-align:left;display:grid;grid-template-columns:40px 1fr;gap:10px;align-items:center;transition:border-color .2s,transform .2s}
+.cross button:hover{border-color:var(--gold);transform:translateY(-3px)}
+.cross q{font-family:var(--hand);font-size:15px;line-height:1.6;quotes:"「" "」"}
+.gbtns{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.gbtn{background:var(--gold);color:#2b1d10;border:none;border-radius:6px;padding:8px 16px;font-weight:700}
+.gbtn.alt{background:transparent;color:var(--gfg);border:1.5px solid var(--gline)}
+@media (max-width:980px){.play{grid-template-columns:1fr 1fr}.play .center{grid-column:1/-1;order:-1}.pickgrid{grid-template-columns:1fr 1fr}.shelf{grid-template-columns:repeat(6,minmax(0,1fr))}}
+@media (max-width:600px){.play,.cross{grid-template-columns:1fr}.pickgrid{grid-template-columns:1fr}}
+
+/* ===== 看見華新街：相簿 ===== */
+[hidden]{display:none!important}
+nav.top a.navgal{background:var(--red);color:#fff;border-radius:999px;padding:2px 12px;border:none}
+nav.top a.navgal:hover{background:var(--jade)}
+nav.top a.active{border-color:var(--red)}
+nav.top a.navgal.active{background:var(--jade)}
+.galhead{padding-block:56px 24px}
+.galtitle{font-size:clamp(44px,8vw,88px);font-weight:900;letter-spacing:.06em;margin-top:6px}
+.galtitle{background:linear-gradient(90deg,var(--red),var(--gold),var(--jade),var(--red));background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:galshine 8s linear infinite}
+@keyframes galshine{to{background-position:300% 0}}
+.galhead .lead{margin-top:10px}
+.galnote{margin-top:14px;font-size:14px;color:var(--muted);border-left:3px solid var(--gold);padding-left:10px;max-width:62ch}
+.galbody{padding-block:8px 60px}
+.compare{position:relative;aspect-ratio:16/7;max-width:100%;border-radius:10px;overflow:hidden;border:1px solid var(--line);user-select:none;--x:50%}
+.cmp-layer{position:absolute;inset:0;display:grid;place-items:center}
+.cmp-now{background:#1d2450}
+.cmp-layer svg{position:absolute;inset:0;width:100%;height:100%}
+.cmp-then{background:#9ccfe8;clip-path:inset(0 calc(100% - var(--x)) 0 0)}
+.cmp-tag,.cmp-hint{z-index:1}
+.cmp-pairs{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 0}
+.cmp-pairs button{border:1.5px solid var(--line);background:var(--paper);color:var(--fg);border-radius:999px;padding:4px 14px;font-size:14px}
+.cmp-pairs button[aria-pressed="true"]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.cmp-tag{position:absolute;top:12px;font-family:var(--display);font-weight:900;font-size:22px;color:#fff;background:rgba(0,0,0,.45);border-radius:6px;padding:0 12px}
+.cmp-now .cmp-tag{right:12px}.cmp-then .cmp-tag{left:12px}
+.cmp-hint{background:rgba(0,0,0,.45);color:#fff;font-size:14px;border-radius:999px;padding:2px 14px}
+.cmp-hint{position:absolute;bottom:14px}.cmp-now .cmp-hint{right:14px}.cmp-then .cmp-hint{left:14px}
+.cmp-bar{position:absolute;top:0;bottom:0;left:var(--x);width:3px;background:#fff;translate:-50% 0;pointer-events:none}
+.cmp-bar span{position:absolute;top:50%;left:50%;translate:-50% -50%;width:40px;height:40px;border-radius:50%;background:#fff;color:#221b18;display:grid;place-items:center;font-weight:900;box-shadow:0 2px 10px rgba(0,0,0,.3)}
+.compare input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.compare:has(input:focus-visible){outline:3px solid var(--gold);outline-offset:2px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.chips button{border:1.5px solid var(--line);background:var(--paper);color:var(--fg);border-radius:999px;padding:4px 14px;font-size:14px;transition:background .2s,color .2s,border-color .2s}
+.chips button[aria-pressed="true"]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.chips button b{font-weight:500;opacity:.6;margin-left:4px;font-variant-numeric:tabular-nums}
+.masonry{columns:3 260px;column-gap:14px}
+.ph{break-inside:avoid;margin:0 0 14px;display:block;width:100%;border:none;padding:0;background:none;text-align:left;color:var(--fg);cursor:zoom-in;animation:phin .6s cubic-bezier(.2,.8,.2,1) both}
+@keyframes phin{from{opacity:0;transform:translateY(24px) scale(.96)}to{opacity:1;transform:none}}
+.ph .img{position:relative;border-radius:8px;overflow:hidden;display:grid;place-items:center;max-width:100%;transition:transform .35s}
+.ph:hover .img{transform:scale(1.025)}
+.ph .img::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 55%,rgba(0,0,0,.55));opacity:0;transition:opacity .3s}
+.ph:hover .img::after{opacity:1}
+.ph .ico{width:44px;height:44px;opacity:.55}
+.ph .cat{position:absolute;left:10px;top:10px;font-size:12px;font-weight:700;background:rgba(0,0,0,.4);color:#fff;border-radius:4px;padding:0 8px}
+.ph .pend{position:absolute;right:10px;top:10px;font-size:11px;color:#fff;opacity:.8}
+.ph .cap{display:block;margin-top:6px;font-family:var(--hand);font-size:17px;line-height:1.5}
+.lightbox{position:fixed;inset:0;z-index:30;background:rgba(15,10,8,.92);display:flex;align-items:center;justify-content:center;gap:12px;
+  padding:max(20px,env(safe-area-inset-top,0px)) max(16px,env(safe-area-inset-right,0px)) max(20px,env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px));animation:fadeup .3s ease both}
+.lb-fig{margin:0;max-width:min(900px,100%);flex:1;display:grid;gap:12px;color:#f4ece4}
+.lb-img{border-radius:8px;display:grid;place-items:center;max-height:70vh;width:100%;animation:phin .4s ease both}
+.lb-fig figcaption{font-family:var(--hand);font-size:20px;line-height:1.6}
+.lb-fig figcaption small{display:block;font-family:var(--body);font-size:13px;color:#b9aaa0;margin-top:4px}
+.lb-close{position:absolute;top:max(12px,env(safe-area-inset-top,0px));right:max(16px,env(safe-area-inset-right,0px));background:none;border:none;color:#fff;font-size:36px;line-height:1}
+.lb-nav{background:rgba(255,255,255,.12);border:none;color:#fff;font-size:32px;width:44px;height:64px;border-radius:8px;flex:none}
+.lb-nav:hover{background:rgba(255,255,255,.25)}
+@media (max-width:600px){.lb-nav{position:absolute;bottom:max(16px,env(safe-area-inset-bottom,0px))}.lb-prev{left:16px}.lb-next{right:16px}.compare{aspect-ratio:4/3}.cmp-hint{font-size:12px}}
+
+
+/* ===== 人口數據 ===== */
+.popgrid{display:grid;grid-template-columns:1fr 1.3fr;gap:32px;align-items:center}
+.popstat{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.popstat > div:not(.ps-arrow){display:grid;min-width:0}
+.ps-num{font-family:var(--display);font-weight:900;font-size:clamp(56px,9vw,96px);line-height:1;color:var(--red);font-variant-numeric:tabular-nums}
+.popstat > div:last-child .ps-num{color:var(--jade)}
+.ps-unit{font-family:var(--display);font-weight:900;font-size:22px}
+.popstat p{font-size:14px;color:var(--muted);max-width:14em;margin-top:4px}
+.ps-arrow{font-size:40px;color:var(--gold)}
+.popchart h3{font-size:20px;margin-bottom:16px}
+.popbars{display:grid;gap:14px;margin-bottom:14px}
+.pb-row{display:grid;grid-template-columns:7em minmax(0,1fr) 6.5em;gap:12px;align-items:center;font-size:15px}
+.pb-name{text-align:right;color:var(--fg)}
+.pb-val{font-variant-numeric:tabular-nums;font-weight:700}
+.pb-track{position:relative;height:22px;border-bottom:1px solid var(--line)}
+.pb-bar,.pb-range{position:absolute;top:0;bottom:0;left:0;width:0;border-radius:0 4px 4px 0;transition:width 1.2s cubic-bezier(.2,.8,.2,1)}
+.pb-bar{background:var(--jade)}
+.pb-range{left:calc(var(--l) + 2px);background:repeating-linear-gradient(135deg,var(--jade) 0 3px,transparent 3px 7px);opacity:.75;transition-delay:1s}
+.popbars.grow .pb-bar,.popbars.grow .pb-range{width:var(--w)}
+.pb-row:nth-child(2) .pb-bar{transition-delay:.15s}.pb-row:nth-child(3) .pb-bar{transition-delay:.3s}.pb-row:nth-child(4) .pb-bar{transition-delay:.45s}
+.pb-row:hover .pb-bar{filter:brightness(1.15)}
+@media (max-width:820px){.popgrid{grid-template-columns:1fr}.pb-row{grid-template-columns:5.5em minmax(0,1fr) 6em;font-size:14px}}
+
+
+/* ===== 進入華新街 卡片 ===== */
+.mphoto{aspect-ratio:4/3;max-width:100%;border-radius:6px;display:grid;place-items:center;align-content:center;gap:6px;color:#fff;font-size:13px}
+.mphoto svg{width:44px;height:44px;opacity:.7}
+.mstory{font-family:var(--hand);font-size:19px;line-height:1.75;min-height:5.2em}
+.mknow{font-size:14px;line-height:1.75;color:var(--muted);border-top:1px solid var(--line);padding-top:10px}
+.mknow b{display:inline-block;color:var(--jade);margin-right:8px}
+.mnav{display:flex;justify-content:space-between;align-items:center;font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums}
+.mnav button{border:1.5px solid var(--line);background:var(--bg);color:var(--fg);border-radius:999px;padding:3px 12px;font-size:13px}
+.mnav button:hover{border-color:var(--jade)}
+
+.tk-n{display:block;font-size:13px;letter-spacing:.15em;color:var(--red);font-weight:700;margin-bottom:6px}
+.take div:nth-child(2) .tk-n{color:var(--gold)}.take div:nth-child(3) .tk-n{color:var(--jade)}
+
+.src{font-size:12px;color:var(--jade);border:1px solid var(--jade);border-radius:4px;padding:0 6px;text-decoration:none;white-space:nowrap}
+.src:hover{background:var(--jade);color:#fff}
+
+/* ===== motion ===== */
+.progress{position:absolute;left:0;bottom:-1px;height:3px;width:100%;background:linear-gradient(90deg,var(--red),var(--gold),var(--jade));transform-origin:left;transform:scaleX(0)}
+.hero h1{position:relative;padding-bottom:14px}
+.hero h1 .ch{display:inline-block;transform-origin:50% 0;
+  animation:rise .9s cubic-bezier(.3,1.6,.5,1) both,wave 3.2s ease-in-out infinite;
+  animation-delay:var(--d),calc(var(--d) + 1.3s);
+  transition:rotate .7s cubic-bezier(.4,0,.2,1),color .5s,translate .35s ease-out,text-shadow .5s}
+.hero h1 .ch.flip{rotate:y 360deg}
+.hero h1 .ch.red{color:var(--red);text-shadow:4px 4px 0 var(--soft)}
+.hero h1 .ch.jade{color:var(--jade);text-shadow:4px 4px 0 var(--jsoft)}
+.hero h1 .ch.gold{color:var(--gold)}
+@keyframes rise{from{opacity:0;transform:translateY(-1.4em) rotate(-25deg)}to{opacity:1;transform:none}}
+@keyframes wave{0%,100%{transform:translateY(0) rotate(0)}25%{transform:translateY(-.09em) rotate(-3deg)}75%{transform:translateY(.05em) rotate(3deg)}}
+.brush{position:absolute;left:0;bottom:0;width:min(100%,8.5em);height:18px;overflow:visible}
+.brush path{fill:none;stroke:var(--red);stroke-width:9;stroke-linecap:round;stroke-dasharray:600;stroke-dashoffset:600;animation:draw 1.2s 1.4s cubic-bezier(.6,0,.2,1) forwards,brushcolor 8s 2.6s infinite}
+@keyframes brushcolor{0%,45%{stroke:var(--red)}50%,95%{stroke:var(--jade)}100%{stroke:var(--red)}}
+@keyframes rise{from{opacity:0;transform:translateY(.5em) rotate(4deg)}to{opacity:1;transform:none}}
+.hero .sub,.hero .q,.hero .cta,.hero .by{animation:fadeup .8s ease both}
+.hero .sub{animation-delay:.7s}.hero .q{animation-delay:.95s}.hero .cta{animation-delay:1.15s}.hero .by{animation-delay:1.3s}
+@keyframes fadeup{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.sign{animation:drop 1s cubic-bezier(.3,1.5,.5,1) both,sway 6s ease-in-out 1s infinite}
+.sign:nth-child(1){animation-delay:.1s,1.1s}.sign:nth-child(2){animation-delay:.25s,-2s}.sign:nth-child(3){animation-delay:.4s,-1s}
+.sign:nth-child(4){animation-delay:.55s,-3s}.sign:nth-child(5){animation-delay:.7s,-.5s}
+@keyframes drop{from{opacity:0;transform:translateY(-120px) rotate(-8deg)}to{opacity:1;transform:rotate(0)}}
+.steam{position:absolute;width:10px;height:40px;border-radius:50%;border-left:2px solid var(--muted);opacity:0;animation:steam 3.2s ease-in infinite;pointer-events:none}
+@keyframes steam{0%{opacity:0;transform:translateY(0) scaleX(1)}30%{opacity:.5}100%{opacity:0;transform:translateY(-50px) scaleX(-1.4)}}
+.ticker{overflow:hidden;border-block:1px solid var(--line);background:var(--paper);margin-inline:calc(-1*max(16px,env(safe-area-inset-left,0px)))}
+.ticker div{display:flex;gap:40px;width:max-content;padding-block:10px;font-family:var(--display);font-weight:900;font-size:18px;animation:marquee 32s linear infinite}
+.ticker span:nth-child(3n+1){color:var(--red)}.ticker span:nth-child(3n+2){color:var(--jade)}.ticker span:nth-child(3n){color:var(--gold)}
+@keyframes marquee{to{transform:translateX(-50%)}}
+@supports (animation-timeline:view()){
+  .reveal{animation:reveal linear both;animation-timeline:view();animation-range:entry 0% entry 40%}
+  @keyframes reveal{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}}
+  .tl::after{content:"";position:absolute;left:8px;top:6px;bottom:6px;width:2px;background:var(--red);transform-origin:top;
+    animation:grow linear both;animation-timeline:view();animation-range:entry 20% cover 70%}
+  @keyframes grow{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+  .progress{animation:grow-x linear both;animation-timeline:scroll(root)}
+  @keyframes grow-x{to{transform:scaleX(1)}}
+}
+.tl li::before{z-index:1}
+.tl li:hover::before{background:var(--red);transform:scale(1.25);transition:.2s}
+.lens .flip{animation:flip .5s ease both}
+.lens .flip:nth-child(2){animation-delay:.08s}.lens .flip:nth-child(3){animation-delay:.16s}
+@keyframes flip{from{opacity:0;transform:perspective(700px) rotateY(-70deg)}to{opacity:1;transform:none}}
+.lens article,.person{transition:transform .25s,box-shadow .25s}
+.lens article:hover,.person:hover{transform:translateY(-4px);box-shadow:0 10px 24px rgba(0,0,0,.08)}
+.person .face{position:relative;overflow:hidden}
+.person .face::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.25) 50%,transparent 70%);transform:translateX(-100%);transition:transform .7s}
+.person:hover .face::after{transform:translateX(100%)}
+.pin .ring{fill:none;stroke:var(--jade);stroke-width:2;opacity:0}
+.pin.on .ring{animation:ping 1.6s ease-out infinite}
+@keyframes ping{from{opacity:.8;r:10}to{opacity:0;r:28}}
+.walker{fill:var(--gold);offset-path:path("M30 182 H530");animation:walk 14s linear infinite}
+@keyframes walk{from{offset-distance:0%}to{offset-distance:100%}}
+.card.slide{animation:slidein .45s cubic-bezier(.2,.8,.2,1) both}
+@keyframes slidein{from{opacity:0;transform:translateX(24px)}to{opacity:1;transform:none}}
+.rpg .scene .cur{display:inline-block;width:.5em;border-bottom:2px solid var(--gold);animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.choices button,.roles button{animation:fadeup .4s ease both}
+.choices button:nth-child(2),.roles button:nth-child(2){animation-delay:.1s}
+.choices button,.roles button{transition:transform .15s,border-color .15s,background .15s}
+.choices button:hover,.roles button:hover{transform:translateX(6px)}
+.meter i.bump{animation:bump .5s}
+@keyframes bump{50%{filter:brightness(1.5)}}
+#splash{position:fixed;inset:0;pointer-events:none;z-index:20}
+.btn{transition:transform .15s}.btn:hover{transform:translateY(-2px)}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+}
+
+@media (max-width:820px){
+  .hero,.intro,.mapgrid{grid-template-columns:1fr}
+  .signs{height:280px}.sign{font-size:21px}
+  .lens,.people,.take{grid-template-columns:1fr}
+  .tl li{grid-template-columns:1fr}.tl .home{grid-column:1}
+  .roles{grid-template-columns:1fr}
+  nav.top a{font-size:13px}
+}
+</style>
+</head>
+<body>
+<nav class="top"><div class="wrap">
+  <a class="brand" href="#top">華新街</a>
+  <a href="#about">了解華新街</a>
+  <a href="#game">成為緬甸街華僑</a>
+  <a href="#map">進入華新街</a>
+  <a href="#gallery" class="navgal">看見華新街</a>
+  <button class="sound" id="soundBtn" aria-pressed="false">♪ 環境聲</button>
+</div><div class="progress"></div></nav>
+
+<main id="home">
+<span id="top"></span>
+
+<div class="wrap">
+<header class="hero">
+  <div>
+    <p class="eyebrow">新北市中和區・緬甸街</p>
+    <h1 id="h1">從異鄉，<br>到家鄉</h1>
+    <p class="sub">華新街移民文化的保存與傳承</p>
+    <p class="q">一碗魚湯麵要熬多久，<br>才能把異鄉熬成家鄉？</p>
+    <div class="cta">
+      <a class="btn red" href="#map">進入華新街</a>
+      <a class="btn ghost" href="#game">成為緬甸街華僑</a>
+    </div>
+    <p class="by">姚舒懷・柴涵聖・廖翊雯</p>
+  </div>
+  <div class="signs" id="signs" aria-hidden="true">
+    <div class="sign">魚湯麵<small>မုန့်ဟင်းခါး</small></div>
+    <div class="sign">清真小吃</div>
+    <div class="sign">緬甸奶茶</div>
+    <div class="sign">雲南米干</div>
+    <div class="sign">南洋雜貨</div>
+  </div>
+</header>
+<div class="ticker" aria-hidden="true"><div id="ticker"></div></div>
+</div>
+
+
+<div class="giant" aria-hidden="true"><div>從異鄉　到家鄉　從異鄉　到家鄉　從異鄉</div><div>保存與傳承　保存與傳承　保存與傳承</div></div>
+
+<section class="ch" id="day"><div class="wrap">
+  <div class="chhead reveal"><span class="eyebrow">往下捲動</span><h2>一條街的六十年</h2></div>
+  <p class="lead" style="margin-bottom:24px">從田邊的 3 戶人家，到住著上萬名緬甸華僑的街區。往下捲，看華新街怎麼一點一點長成今天的樣子。</p>
+  <div class="day">
+    <div class="stage" id="stage" data-s="0">
+      <svg id="streetsvg" viewBox="0 0 800 460" role="img" aria-label="華新街從 1960 年代到 2025 年的變化示意插畫"></svg>
+      <div class="hud"><span><b id="hudyr">1960 年代以前</b></span><span class="r"><b id="hudwho">只有 3 戶緬甸人</b></span></div>
+    </div>
+    <div class="steps">
+      <div class="step" data-s="0"><time>1960 年代以前</time><p>中和南勢角還是台北近郊，四周是農田和山林，土地和生活費都便宜。這時華新街只住著 3 戶緬甸人。</p></div>
+      <div class="step" data-s="1"><time>1960–70 年代</time><p>緬甸政變、國有化、廢鈔，1967 年又發生排華暴動，許多緬甸華僑離開。台灣開放華僑學生來台就學，父母再依親過來。南勢角交通方便，附近工廠有工作，大家在這裡落腳。</p></div>
+      <div class="step" data-s="2"><time>1997–1999</time><p>1997 年，中和的緬華社群自發在華新街舉辦首屆中和緬甸潑水節，引起市公所關注；1998 年市公所參與並擴大辦理，隔年移到捷運南勢角站旁的廣場。到 1999 年，這裡已住著約 1–2 萬名緬甸人。</p></div>
+      <div class="step" data-s="3"><time>2010–2011</time><p>2010 年，中和市公所把華新街打造成「南洋觀光美食街」。2011 年，點燈節擴大為「中和點燈文化節」。</p></div>
+      <div class="step" data-s="4"><time>2025</time><p>華新街及周遭住著約 1–2 萬名緬甸華僑。每年 4 月潑水、10 月點燈，從異鄉帶來的節日，成了這條街每年的日常。</p></div>
+    </div>
+  </div>
+  <p class="note" style="margin-top:12px">＊示意動畫，畫面中的房屋與人數不代表實際比例。資料：小組整理。</p>
+</div></section>
+
+<section class="ch" id="about"><div class="wrap">
+  <div class="chhead reveal"><span class="eyebrow">了解</span><h2>這條街從哪裡來</h2></div>
+  <div class="intro reveal">
+    <div style="display:grid;gap:16px">
+      <p class="lead">華新街位於新北市中和區南勢角，又被稱為「緬甸街」。1960 年代以前，這裡只住著 3 戶緬甸人；1960 至 70 年代，大批緬甸華僑來台，在這裡定居並形成聚落。</p>
+      <p class="lead">今天，華新街及周遭住著約 1–2 萬名緬甸華僑。緬甸奶茶、魚湯麵、雲南米干，還有每年 4 月的潑水節與 10 月的點燈節，都從緬甸被帶到這裡，保存至今。</p>
+      <div class="foods"><button data-kw="tea">緬甸奶茶</button><button data-kw="soup">魚湯麵</button><button data-kw="mixian">雲南米干</button><button data-kw="water">潑水節</button><button data-kw="light">點燈節</button></div>
+      <p class="note">點一下關鍵字，看看它的故事。</p>
+    </div>
+    <div class="issues">
+      <p class="eyebrow">專題主軸・華新街移民文化的保存與傳承</p>
+      <div class="issue"><i style="background:var(--red)"></i><b>留下來的</b><span>飲食、節慶、語言與信仰：第一代從緬甸帶來、在這條街上保存至今的文化。</span></div>
+      <div class="issue"><i style="background:var(--jade)"></i><b>傳下去的</b><span>家裡的菜、家鄉話、老店的手藝，怎麼從上一代交到下一代手上。</span></div>
+      <div class="issue"><i style="background:var(--gold)"></i><b>正在消失的</b><span>老店收攤、年輕一代不太會說家鄉話，有些東西正在慢慢改變。</span></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="ch" id="lens"><div class="wipe" id="wipe"></div><div class="bigword" id="bigword">昔</div><div class="wrap">
+  <div class="chhead reveal"><span class="eyebrow">以前／現在</span><h2>同一樣東西，留下了什麼，又改變了什麼</h2></div>
+  <div class="toggle" role="group" aria-label="切換以前或現在">
+    <button id="btnOut" aria-pressed="true">以前</button>
+    <button id="btnIn" aria-pressed="false">現在</button>
+  </div>
+  <div class="lens" id="lensCards" data-mode="out"></div>
+  <p class="note" style="margin-top:14px">＊資料：小組整理，正式上線前請補上原始出處。</p>
+</div></section>
+
+<section class="ch" id="history"><div class="wrap">
+  <div class="chhead reveal"><span class="eyebrow">移民歷史</span><h2>大歷史，怎麼走進一個家的餐桌</h2></div>
+  <p class="lead" style="margin-bottom:30px">每個年代下方的綠字，是同一段歷史落在一個家庭裡的樣子（虛構示意）。</p>
+  <div class="route" id="route">
+    <svg viewBox="0 0 800 300" role="img" aria-label="從緬甸到台灣中和的遷徙路線示意">
+      <g class="dotland" id="dotland"></g>
+      <path class="arc" d="M150 210 C 300 30, 520 30, 660 120" stroke="var(--red)"/>
+      <path class="arc" d="M190 180 C 330 60, 520 60, 660 120" stroke="var(--gold)"/>
+      <path class="arc" d="M140 240 C 320 110, 520 110, 660 120" stroke="var(--jade)"/>
+      <circle r="6" fill="var(--red)"><animateMotion dur="4s" repeatCount="indefinite" path="M150 210 C 300 30, 520 30, 660 120"/></circle>
+      <circle r="5" fill="var(--gold)"><animateMotion dur="4s" begin="1.3s" repeatCount="indefinite" path="M190 180 C 330 60, 520 60, 660 120"/></circle>
+      <circle r="5" fill="var(--jade)"><animateMotion dur="4s" begin="2.6s" repeatCount="indefinite" path="M140 240 C 320 110, 520 110, 660 120"/></circle>
+      <circle class="city" cx="150" cy="210" r="6"/><circle class="city" cx="190" cy="180" r="6"/><circle class="city" cx="140" cy="240" r="6"/>
+      <circle class="city" cx="660" cy="120" r="8"/><circle class="pulse" cx="660" cy="120" r="8"/>
+      
+      <text x="80" y="130" font-size="22" font-weight="900" font-family="Noto Serif TC,serif">緬甸</text>
+      <text x="680" y="116" font-size="14">中和華新街</text>
+      <text x="640" y="200" font-size="22" font-weight="900" font-family="Noto Serif TC,serif">台灣</text>
+      <g font-size="12"><rect x="24" y="270" width="12" height="4" fill="var(--red)"/><text x="42" y="276">1962–64 政變、國有化、廢鈔</text>
+      <rect x="230" y="270" width="12" height="4" fill="var(--gold)"/><text x="248" y="276">1967 排華暴動</text>
+      <rect x="350" y="270" width="12" height="4" fill="var(--jade)"/><text x="368" y="276">學生來台就學、家人依親</text></g>
+    </svg>
+  </div>
+  <ul class="tl">
+    <li class="reveal"><time>1948</time><p>緬甸脫離英國殖民統治，獨立建國。</p><p class="home">那時，家裡在緬甸已經做了好幾代的生意。</p></li>
+    <li class="reveal"><time>1962–1964</time><p>1962 年奈溫將軍發動政變，軍政府上台。1963 年推行社會主義政策，大量公司與財產被收歸國有；1964 年實施廢鈔，50 元與 100 元紙幣在短暫開放兌換後停止兌換、完全失去價值，在商界十分活躍的華人受到嚴重衝擊。</p><p class="home">店被收走了，存下來的鈔票一夜之間變成廢紙。</p></li>
+    <li class="reveal"><time>1960–70 年代</time><p>華文學校受到限制，華人經商、教育與社會發展的空間縮小。1967 年緬甸發生大規模排華暴動，促使更多緬甸華人移居海外。</p><p class="home">孩子沒有地方讀華文，大人開始商量要不要離開。</p></li>
+    <li class="reveal"><time>1960–70 年代</time><p>台灣政府提供華僑來台的機會，尤其開放學生來台就學，父母之後可以依親來台。中和南勢角離台北近、交通便利，還保有大量農田與山林，地價與生活成本低，附近也有工廠的工作機會，許多緬甸華僑在此定居，形成聚落。</p><p class="home">哥哥先來台灣讀書，幾年後全家依親過來，在中和的工廠找到工作。</p></li>
+    <li class="reveal"><time>1997–1999</time><p>1997 年，中和的緬華社群自發在華新街舉辦首屆中和緬甸潑水節，引起中和市公所關注。1998 年，市公所參與並擴大辦理，隔年將活動移至捷運南勢角站旁的廣場。當時，華新街一帶已有緬華社群聚居。根據新北市政府公布的屆次推算，首屆緬甸光明點燈節也可能於 1999 年舉辦。 <a class="src" href="https://www.sshm.ntpc.gov.tw" target="_blank" rel="noopener">資料來源</a></p><p class="home">第一次在台灣潑水，長輩說，好像回到了家。</p></li>
+    <li class="reveal"><time>2010–2011</time><p>2010 年，中和市公所將華新街打造為「南洋觀光美食街」。2011 年，點燈節擴大規模，成為「中和點燈文化節」。</p><p class="home">街上的人愈來愈多，有很多人第一次認識緬甸的節日。</p></li>
+  </ul>
+  <p class="note" style="margin-top:22px">＊歷史資料：小組整理，正式上線前請補上原始出處。綠字家庭故事為虛構示意。</p>
+</div></section>
+
+
+<section class="ch" id="numbers"><div class="wrap">
+  <div class="chhead reveal"><span class="eyebrow">人口數據</span><h2>從 3 戶，到上萬人</h2></div>
+  <div class="popgrid">
+    <div class="popstat reveal">
+      <div><span class="ps-num">3</span><span class="ps-unit">戶</span><p>1960 年代排華前，住在華新街的緬甸人</p></div>
+      <div class="ps-arrow" aria-hidden="true">→</div>
+      <div><span class="ps-num">1–2</span><span class="ps-unit">萬人</span><p>1999 年，華新街的緬甸人</p></div>
+    </div>
+    <div class="popchart reveal">
+      <h3>2025 年，緬甸華僑住在哪裡</h3>
+      <div id="popbars" class="popbars"></div>
+      <p class="note">華新里總人口約 7,986 人，其中也包含泰國、越南、印尼等東南亞新住民和台灣居民。</p>
+    </div>
+  </div>
+  <p class="note" style="margin-top:14px">＊資料：小組整理，數字皆為約略值，正式上線前請補上原始出處。</p>
+</div></section>
+
+<section class="ch" id="people"><div class="wrap">
+  <div class="chhead reveal"><span class="eyebrow">三代人</span><h2>家鄉，是怎麼被留下來的</h2></div>
+  <div class="people">
+    <article class="person reveal"><div class="face" style="background:var(--red)">第一代・帶過來</div><div class="txt">
+      <blockquote>「孩子先來台灣讀書，過了幾年我們也依親過來。那時候中和還有好多田。我們帶來的，是家鄉話和佛堂裡的那盞燈。」</blockquote>
+      <p class="note">1960–70 年代來台的第一代。帶來語言與信仰。</p></div></article>
+    <article class="person reveal"><div class="face" style="background:var(--jade)">第二代・守下來</div><div class="txt">
+      <blockquote>「1997 年那次潑水節，是我們自己在街上辦的。那時候只是想讓長輩在台灣也能過個年。」</blockquote>
+      <p class="note">在台灣長大的第二代。把節慶守下來。</p></div></article>
+    <article class="person reveal"><div class="face" style="background:var(--gold);color:#3a2408">第三代・傳下去</div><div class="txt">
+      <blockquote>「點燈節那天，奶奶要我向她和爸媽行禮道謝。以前覺得麻煩，現在才懂，那是在學怎麼感恩。」</blockquote>
+      <p class="note">在華新街長大的第三代。把家鄉的意義傳下去。</p></div></article>
+  </div>
+  <p class="note" style="margin-top:14px">＊三位人物為依歷史資料撰寫的虛構角色，非真實採訪。</p>
+</div></section>
+
+<section class="ch" id="map"><div class="wrap">
+  <div class="chhead reveal"><span class="eyebrow">進入華新街</span><h2>點一個地點，走進那裡的故事</h2></div>
+  <div class="mapgrid">
+    <div class="mapbox">
+      <svg viewBox="0 0 560 360" role="img" aria-label="華新街示意地圖">
+        <rect x="0" y="0" width="560" height="360" fill="var(--paper)"/>
+        <rect x="30" y="160" width="500" height="44" rx="4" fill="var(--soft)"/>
+        <text x="280" y="187" text-anchor="middle" fill="var(--red)" font-family="Noto Serif TC,serif" font-weight="900" font-size="16" letter-spacing="8">華 新 街</text>
+        <g fill="none" stroke="var(--line)" stroke-width="2">
+          <rect x="40" y="50" width="100" height="90" rx="3"/><rect x="160" y="50" width="120" height="90" rx="3"/>
+          <rect x="300" y="50" width="90" height="90" rx="3"/><rect x="410" y="50" width="110" height="90" rx="3"/>
+          <rect x="40" y="224" width="140" height="90" rx="3"/><rect x="200" y="224" width="100" height="90" rx="3"/>
+          <rect x="320" y="224" width="200" height="90" rx="3"/>
+        </g>
+        <circle class="walker" r="6"/>
+        <text x="30" y="345" fill="var(--muted)" font-size="11" font-family="Noto Sans TC,sans-serif">示意圖，非實際比例</text>
+        <g id="pins"></g>
+      </svg>
+    </div>
+    <div class="card" id="mapCard" aria-live="polite"></div>
+  </div>
+</div></section>
+
+<section class="ch" id="game"><div class="wrap">
+  <div class="chhead reveal"><span class="eyebrow">互動體驗</span><h2>成為緬甸街華僑</h2></div>
+  <p class="lead" style="margin-bottom:24px">選一個人，走過他的一生：從緬甸到華新街，什麼被帶了過來，什麼被傳了下去。四個人的人生會在 2026 年潑水節的同一個下午交會，沿路收集散落在街上的記憶卡。</p>
+  <div class="game" id="game-root"></div>
+  <p class="note" style="margin-top:12px">＊目前四位角色與情節為試作示意。正式版將依小組實際採訪的緬甸華僑二代、三代，以及兩位公開採訪對象改寫，並標註出處。</p>
+</div></section>
+
+<section class="ch"><div class="wrap">
+  <div class="chhead reveal"><span class="eyebrow">帶走</span><h2>讓華新街的故事繼續</h2></div>
+  <div class="take reveal">
+    <div><span class="tk-n">01｜記憶</span><b>追尋移民的足跡</b>從移民的歷史出發，認識不同族群來到華新街的原因，以及他們如何在這裡落地生根。</div>
+    <div><span class="tk-n">02｜保存</span><b>留住文化的記憶</b>從語言、飲食、節慶到日常生活，記錄華新街獨特的文化樣貌，讓珍貴的移民記憶得以保存。</div>
+    <div><span class="tk-n">03｜傳承</span><b>延續文化的生命</b>讓更多人認識並理解移民文化，透過世代交流與文化分享，使華新街的故事持續流傳。</div>
+  </div>
+</div></section>
+
+<div class="wrap"><footer>
+  <p>《從異鄉，到家鄉》網頁敘事專題・姚舒懷、柴涵聖、廖翊雯</p>
+  <p>故事來源：小組實際採訪、公開採訪資料及《思想起說故事》Podcast 腳本（待授權確認）</p>
+  <p>互動參考：<a href="https://pudding.cool/2026/02/womens-sizing/">The Pudding</a>・<a href="https://artsandculture.google.com/project/exhibits">Google Arts &amp; Culture</a>・<a href="https://1in8b.life/zh/">八十億分之一</a></p>
+</footer></div>
+</main>
+<main id="gallery" hidden>
+<section class="galhead"><div class="wrap">
+  <p class="eyebrow">相簿</p>
+  <h2 class="galtitle">看見華新街</h2>
+  <p class="lead">鏡頭下的華新街：一碗湯、一塊招牌、一雙拉奶茶的手。每一張照片，都是被留下來的一部分。</p>
+  <p class="galnote">照片正在拍攝與整理中。目前的格子是佔位圖，上面寫的是預計要拍的畫面，也可以當作拍攝清單。</p>
+</div></section>
+<section class="galbody"><div class="wrap">
+  <div class="compare" id="compare">
+    <div class="cmp-layer cmp-now" id="cmpNight"><span class="cmp-tag">夜晚</span><span class="cmp-hint" id="hintNight">晚上燈亮後（待拍攝）</span></div>
+    <div class="cmp-layer cmp-then" id="cmpDay"><span class="cmp-tag">白天</span><span class="cmp-hint" id="hintDay">同一個角度的白天（待拍攝）</span></div>
+    <div class="cmp-bar" id="cmpBar"><span>⇆</span></div>
+    <input type="range" id="cmpRange" min="0" max="100" value="50" aria-label="拖曳比較以前與現在">
+  </div>
+  <div class="cmp-pairs" id="cmpPairs" role="group" aria-label="選擇地點"></div>
+  <p class="note" style="margin:8px 0 28px">拖曳中間的把手，比較同一個角落的白天和夜晚。每個地點請在同一位置、同一角度各拍一張。</p>
+  <div class="chips" id="chips" role="group" aria-label="依分類篩選照片"></div>
+  <div class="masonry" id="masonry"></div>
+  <p class="note" style="margin-top:20px">＊照片中若有可辨識的人物，請先取得本人同意再放上網站。</p>
+</div></section>
+<div class="lightbox" id="lightbox" hidden>
+  <button class="lb-close" id="lbClose" aria-label="關閉">×</button>
+  <button class="lb-nav lb-prev" id="lbPrev" aria-label="上一張">‹</button>
+  <figure class="lb-fig"><div class="lb-img" id="lbImg"></div><figcaption id="lbCap"></figcaption></figure>
+  <button class="lb-nav lb-next" id="lbNext" aria-label="下一張">›</button>
+</div>
+</main>
+
+<div class="kwbox" id="kwbox" hidden role="dialog" aria-modal="true" aria-labelledby="kwtitle"><div class="kwcard"><button class="kwclose" id="kwclose" aria-label="關閉">×</button><div id="kwbody" style="display:contents"></div></div></div>
+<canvas id="splash"></canvas>
+<script>
+/* ---------- 以前／現在 ---------- */
+const LENS=[
+  {t:"華新街",out:"1960 年代以前，中和南勢角四周是農田與山林，華新街只住著 3 戶緬甸人。",in:"2010 年被打造為「南洋觀光美食街」；華新街及周遭住著約 1–2 萬名緬甸華僑。",wo:"資料：小組整理",wi:"資料：小組整理（2025）"},
+  {t:"潑水節",out:"1997 年，緬華社群自發在華新街舉辦第一屆潑水節，想在異鄉過緬甸的新年。",in:"1998 年起由中和市公所擴大舉辦，如今每年 4 月舉行，成為地方重要的文化活動。",wo:"資料：小組整理",wi:"資料：小組整理"},
+  {t:"點燈節",out:"在緬甸，人們在緬曆七月月圓時點燈迎接佛陀，也向父母、長輩和師長表達感謝。",in:"2011 年擴大為「中和點燈文化節」，每年 10 月在華新街點亮燈火。",wo:"資料：小組整理",wi:"資料：小組整理"}
+];
+const lensEl=document.getElementById('lensCards'),lensSec=document.getElementById('lens'),wipe=document.getElementById('wipe');let lensMode='out';
+function renderLens(mode,anim){
+  if(anim&&mode!==lensMode){wipe.style.background=mode==='in'?'var(--jsoft)':'var(--soft)';wipe.classList.remove('go');void wipe.offsetWidth;wipe.classList.add('go');
+    lensSec.classList.add('flipping');setTimeout(()=>{lensSec.style.background=wipe.style.background;wipe.classList.remove('go');lensSec.classList.remove('flipping');document.getElementById('bigword').textContent=mode==='in'?'今':'昔'},900)}
+  lensMode=mode;
+  lensEl.dataset.mode=mode;
+  lensEl.innerHTML=LENS.map(l=>`<article class="flip"><span class="eyebrow" style="color:${mode==='in'?'var(--jade)':'var(--red)'}">${mode==='in'?'現在':'以前'}</span><h3>${l.t}</h3><p class="view">${mode==='in'?l.in:l.out}</p><p class="who">${mode==='in'?l.wi:l.wo}</p></article>`).join('');
+  document.getElementById('btnOut').setAttribute('aria-pressed',mode==='out');
+  document.getElementById('btnIn').setAttribute('aria-pressed',mode==='in');
+}
+document.getElementById('btnOut').onclick=()=>renderLens('out',true);
+document.getElementById('btnIn').onclick=()=>renderLens('in',true);
+renderLens('out');
+
+/* ---------- 地圖 ---------- */
+const PLACES=[
+  {x:90,y:150,n:"華新街口",tag:"街景",col:["#4a6fa5","#1b2340"],
+   story:"從南勢角捷運站走過來，轉進華新街，招牌上漸漸出現看不懂的緬甸文字。你走進的，是一條被叫作「緬甸街」的街。",
+   know:"1960 年代以前，這裡只住著 3 戶緬甸人。2010 年，中和市公所把華新街打造為「南洋觀光美食街」。"},
+  {x:220,y:150,n:"奶茶舖",tag:"飲食",col:["#e2a62b","#8a5a1a"],
+   story:"推開門，桌邊坐滿了人。一杯奶茶擺在桌上，旁邊的人聊得正起勁，一坐就是一個早上。在這裡，喝茶從來不只是喝茶。",
+   know:"緬甸奶茶以濃郁紅茶為基底，加入煉乳或奶精，口味偏甜。緬甸人習慣在茶館喝茶、聊天、交朋友，奶茶也是生活文化的一部分。"},
+  {x:345,y:150,n:"魚湯麵店",tag:"飲食",col:["#c8341f","#6e1a10"],
+   story:"早上的店裡飄著香茅和薑的味道。老闆把米線放進碗裡，舀進一大勺濃濃的魚湯，再放上水煮蛋和炸豆餅。",
+   know:"魚湯麵被視為緬甸的國民美食，用魚肉、魚骨加香茅、薑、洋蔥熬湯，有些還加香蕉樹莖和鷹嘴豆粉。在緬甸，它最常出現在早餐桌上。"},
+  {x:465,y:150,n:"雲南米干店",tag:"飲食",col:["#1d6b55","#0f3d30"],
+   story:"一碗冒著熱氣的米干端上桌，滑滑軟軟的米條泡在雞湯裡。為什麼緬甸街上會有雲南菜？答案藏在這些移民的家族故事裡。",
+   know:"雲南米干是用米漿蒸製、切條的傳統料理。早期來台的緬甸華僑有不少具有雲南背景，因此米干也成了華新街的代表美食。"},
+  {x:110,y:214,n:"潑水節會場",tag:"節慶",col:["#2f8fc0","#1b4a6a"],
+   story:"四月中，整條街濕成一片。一盆水潑過來，別急著躲，在這一天，被潑到水代表收到祝福。",
+   know:"潑水節（Thingyan）是緬甸的新年，象徵洗去過去一年的不順。華新街的潑水節在 1997 年由緬華社群自發舉辦，1998 年起由中和市公所擴大舉辦。"},
+  {x:420,y:214,n:"點燈的街",tag:"節慶",col:["#e07a5f","#4a1a30"],
+   story:"秋天的夜晚，寺廟、住家和街道一盞一盞亮起燈。孩子們在家裡向父母和長輩行禮道謝，感謝這一年的照顧。",
+   know:"光明點燈節（Thadingyut）在緬曆七月月圓時舉行，約在國曆 9 至 10 月，源自人們點燈迎接佛陀返回人間的傳說。2011 年擴大為「中和點燈文化節」。"}
+];
+const pinsEl=document.getElementById('pins'),card=document.getElementById('mapCard');
+PLACES.forEach((p,i)=>{
+  const g=document.createElementNS('http://www.w3.org/2000/svg','g');
+  g.setAttribute('class','pin');g.setAttribute('tabindex','0');g.setAttribute('role','button');g.setAttribute('aria-label',p.n);
+  const above=p.y<180;
+  g.innerHTML=`<circle class="ring" cx="${p.x}" cy="${p.y}" r="10"/><circle cx="${p.x}" cy="${p.y}" r="10"/><text x="${p.x}" y="${above?p.y-18:p.y+30}" text-anchor="middle">${p.n}</text>`;
+  g.onclick=()=>showPlace(i);g.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();showPlace(i)}};
+  pinsEl.appendChild(g);
+});
+function showPlace(i){
+  const p=PLACES[i];
+  [...pinsEl.children].forEach((g,j)=>g.classList.toggle('on',j===i));
+  card.classList.remove('slide');void card.offsetWidth;card.classList.add('slide');
+  if(p.n==='潑水節會場'&&ready)splash();
+  card.innerHTML=`<div class="mphoto" style="background:linear-gradient(135deg,${p.col[0]},${p.col[1]})"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="4"/></svg><span>照片待上傳</span></div>
+  <span class="eyebrow">${p.tag}・${p.n}</span><p class="mstory" id="mstory"></p>
+  <p class="mknow"><b>小知識</b>${p.know}</p>
+  <div class="mnav"><button id="mprev" aria-label="上一個地點">‹ 上一站</button><span>${i+1} / ${PLACES.length}</span><button id="mnext" aria-label="下一個地點">下一站 ›</button></div>`;
+  const ms=document.getElementById('mstory');if(ready)type(ms,p.story);else ms.textContent=p.story;
+  document.getElementById('mprev').onclick=()=>showPlace((i-1+PLACES.length)%PLACES.length);
+  document.getElementById('mnext').onclick=()=>showPlace((i+1)%PLACES.length);
+}
+let ready=false;showPlace(0);ready=true;
+
+/* ---------- 成為緬甸街華僑：互動體驗 ---------- */
+const CARDS={
+  tea:{n:"家鄉茶葉",d:"離開臘戌時帶上船的一包茶葉，喝了好多年都捨不得喝完。",c:"#9fd8bf"},
+  photo:{n:"全家福",d:"唯一一張全家人的合照，邊角已經泛黃。",c:"#f2d38b"},
+  recipe:{n:"豌豆粉的故事",d:"一道被說「很臭」的家鄉菜，背後是一整個村子的早晨。",c:"#f7b9a8"},
+  soup:{n:"凌晨三點的湯",d:"湯要熬夠久，客人才喝得出家鄉。",c:"#f2d38b"},
+  apron:{n:"第一件圍裙",d:"早餐店開張那天穿的圍裙，口袋裡還有第一張鈔票。",c:"#9fd8bf"},
+  form:{n:"填完的表格",d:"請對方說慢一點，其實沒有那麼難。",c:"#f7b9a8"},
+  word:{n:"一句緬甸話",d:"爺爺教的第一句：吃飽了沒？",c:"#9fd8bf"},
+  seat:{n:"爺爺的座位",d:"奶茶舖靠窗那張椅子，同學聽故事聽到忘記拍照。",c:"#f2d38b"},
+  dance:{n:"奶奶的舞步",d:"在台上跳的，是奶奶小時候在緬甸學的舞。",c:"#f7b9a8"},
+  list:{n:"網紅美食清單",d:"十家必吃名單，吃完了，卻好像沒認識任何人。",c:"#f2d38b"},
+  story:{n:"阿伯說的故事",d:"一張船票、一包茶葉、六十年。",c:"#9fd8bf"},
+  post:{n:"改過的貼文",d:"刪掉了「出國不用護照」，換成一個人的名字。",c:"#f7b9a8"}
+};
+const ROLES={
+ grandpa:{name:"阿明",tag:"一張船票，帶著全家的未來來台。",gen:"第一代",born:"1945 年・緬甸臘戌",rel:"小宇的爺爺",
+   av:{skin:"#e2ad85",hair:"short",hc:"#e6e2da",shirt:"#1d6b55",glasses:1,bg:"#2f5a4c"},
+   stats:["歸屬感","語言","人際"],init:[40,40,30],th:[60,40],start:"a1",meet:"我坐在騎樓，一個女生問能不能拍我。",
+   end:["她聽了一個多小時才走。你想起那張船票。六十年了，這裡早就是家。","快門聲此起彼落。他們拍得到招牌，拍不到這六十年。不過孫子跑來叫你吃飯時，你還是笑了。","街愈來愈熱鬧，卻愈來愈不像當年的樣子。你不確定，家到底在海的哪一邊。"]},
+ mom:{name:"阿梅",tag:"嫁來台灣，在凌晨三點熬一鍋家鄉的湯。",gen:"新住民",born:"1982 年・緬甸",rel:"小宇的媽媽",
+   av:{skin:"#d79b72",hair:"long",hc:"#2a1d18",shirt:"#c8341f",apron:1,bg:"#6e2a20"},
+   stats:["歸屬感","語言","人際"],init:[30,20,30],th:[60,40],start:"b1",meet:"我在店門口，聽見有人笑我的口音。",
+   end:["那個女生後來又來了，問你湯怎麼熬。你一邊教她一邊想：被看見和被拍下來，是兩回事。","熟客陸續進來，叫你一聲「阿梅」。外面的人怎麼看，你還沒有答案；這張桌子旁的人都知道你是誰。","收攤後你一個人擦桌子。十八年了，有時候你還是會想，自己在這裡算不算客人。"]},
+ kid:{name:"小宇",tag:"在中和出生，總被問「你真正是哪裡人」。",gen:"第二代",born:"2014 年・新北中和",rel:"阿明的孫子",
+   av:{skin:"#e8b48e",hair:"short",hc:"#1f1612",shirt:"#e2a62b",bag:1,bg:"#6b4c14"},
+   stats:["歸屬感","語言","人際"],init:[40,20,40],th:[65,45],start:"c1",meet:"我被主持人點名上台，他叫我緬甸小朋友。",
+   end:["台下有個背相機的姊姊一直幫你鼓掌。十年後，你在大學報告裡寫：家鄉不是一個地點，是有人在等你回來。","你站在台上，不知道該站在哪一邊。十年後你才懂，兩邊都是你的。","你在人群後面看著舞台。這條街是你的，可是你還在想，要怎麼讓別人看見它真正的樣子。"]},
+ tourist:{name:"小晴",tag:"跟著網紅清單，第一次走進華新街。",gen:"遊客",born:"2005 年・台北",rel:"第一次來的大學生",
+   av:{skin:"#f0c7a4",hair:"bun",hc:"#5a3a26",shirt:"#4a6fa5",camera:1,bg:"#2c3e5c"},
+   stats:["理解","好奇","連結"],init:[20,30,10],th:[50,25],start:"d1",meet:"我在人群裡，看見一個緊張的小男生。",
+   end:["你把貼文發出去，第一次覺得自己不是去「看」一條街，而是去認識一些人。下個月，你又去了一次。","照片很好看，按讚也很多。但你一直記得那個小男生的表情，想著下次要不要多問一句。","你拍了很多照片，吃了很多東西。華新街在你的手機裡，很熱鬧，也很遙遠。"]}
+};
+const NODES={
+ a1:{y:1964,age:19,p:"臘戌・家裡的布行",tod:"day",sc:"shop",sp:["父親","去台灣吧。那邊說的話，我們聽得懂。"],
+   t:"政府派人來點貨，父親經營三十年的布行被收歸國有。晚飯時，父親把一張船票推到你面前。",
+   f:"1960 年代緬甸推行國有化政策，許多華人商家受到衝擊，部分家庭因此離開緬甸。",
+   c:[{l:"帶一包家鄉的茶葉",n:"a2",d:[5,0,0],k:"tea"},{l:"帶一張全家福",n:"a2",d:[0,0,5],k:"photo"}]},
+ a2:{y:1965,age:20,p:"台北・工地",tod:"dawn",sc:"site",sp:["工頭","欸，外國人，水泥搬過來！"],
+   t:"下船後，同鄉介紹你到工地做工。你說話帶著雲南口音，工頭總是叫你「那個外國人」。",
+   c:[{l:"「我叫阿明，我是華僑。」",n:"a3",d:[5,0,-5]},{l:"不說話，先把工作做好",n:"a3",d:[0,5,0]},{l:"請工友教你說台語",n:"a3",d:[0,10,5]}]},
+ a3:{y:1975,age:30,p:"中和・同鄉家裡",tod:"night",sc:"home",sp:["老張","阿明，你字寫得好，來幫互助會登記吧？"],
+   t:"十年過去，你在中和租了一個小房間。週末同鄉聚在一起，說雲南話、吃米干，有人提議成立互助會。",
+   f:"早期移民多半靠同鄉介紹工作與住處，聚落就這樣一點一點成形。",
+   c:[{l:"幫忙互助會，認識更多同鄉",n:"a4",d:[5,0,15]},{l:"專心存錢，想開自己的店",n:"a4",d:[5,5,0]}]},
+ a4:{y:1992,age:47,p:"自家餐桌",tod:"dusk",sc:"home",sp:["兒子","我明天可不可以帶便當店的便當？"],
+   t:"兒子放學回來，筷子一放：「同學說我們家吃的東西很臭。」桌上是太太做的豌豆粉。",
+   c:[{l:"跟他講這道菜從哪裡來",n:"a5",d:[10,0,5],k:"recipe"},{l:"「隨便你。」",n:"a5",d:[-10,0,0]},{l:"隔天做一盒，讓他帶去給同學吃",n:"a5",d:[0,0,10]}]},
+ a5:{y:2026,age:81,p:"華新街騎樓・潑水節",tod:"day",sc:"fest",meet:1,sp:["大學生","阿伯，我可以拍你嗎？"],
+   t:"潑水節的下午，街上都是遊客。你坐在常坐的騎樓椅子上。一個背相機的女生停下來，舉起鏡頭又放下。",
+   c:[{l:"「可以。坐下來，我跟你講這條街的故事。」",n:"END",d:[5,0,10]},{l:"揮揮手：「拍街就好。」",n:"END",d:[0,0,0]},{l:"反問她：「你知道這裡為什麼叫緬甸街嗎？」",n:"END",d:[0,5,5]}]},
+
+ b1:{y:2008,age:26,p:"桃園機場",tod:"day",sc:"airport",sp:["先生","別怕，家附近有一條街，大家說的話你都聽得懂。"],
+   t:"你嫁到台灣，先生是阿明的兒子。走出機場，滿街招牌都是字，你只認得一半。",
+   c:[{l:"報名夜校，從注音開始學",n:"b2",d:[0,15,0]},{l:"先跟著婆婆在街上買菜、學說話",n:"b2",d:[5,5,10]}]},
+ b2:{y:2010,age:28,p:"華新街・早餐店",tod:"night",sc:"shop",sp:["婆婆","湯要熬夠久，客人才喝得出家鄉。"],
+   t:"凌晨三點，你開始熬第一鍋魚湯麵的湯。這是你和婆婆一起開的店。",
+   c:[{l:"照婆婆的方法慢慢熬",n:"b3",d:[10,0,0],k:"soup"},{l:"加一點台灣客人喜歡的口味",n:"b3",d:[0,0,10],k:"apron"}]},
+ b3:{y:2013,age:31,p:"區公所",tod:"day",sc:"office",sp:["承辦人員","這個要附戶籍謄本跟這張切結書，還有……"],
+   t:"你去辦居留文件。承辦人員說話很快，有好幾個詞你聽不懂。後面還有人在排隊。",
+   c:[{l:"「不好意思，可以說慢一點嗎？」",n:"b4",d:[5,5,0],k:"form"},{l:"怕麻煩別人，先點頭說好",n:"b4",d:[-5,0,0]}]},
+ b4:{y:2020,age:38,p:"小學家長會",tod:"dusk",sc:"school",sp:["家長","你中文講得很好耶！你是外籍的嗎？"],
+   t:"小宇上小學了。家長會上你分享了孩子的近況，一位家長聽完，笑著說：",
+   f:"「你中文很好」聽起來像稱讚，背後卻常預設對方是外人。這是一種常被忽略的刻板印象。",
+   c:[{l:"「我在這裡生活十二年了。」",n:"b5",d:[10,0,0]},{l:"笑一笑，沒有回答",n:"b5",d:[0,0,0]},{l:"提議在班上辦一場緬甸點心分享會",n:"b5",d:[0,0,15]}]},
+ b5:{y:2026,age:44,p:"早餐店門口・潑水節",tod:"day",sc:"fest",meet:1,sp:["遊客","她講話好好笑。"],
+   t:"潑水節的下午，幾個年輕遊客來拍照。其中一人小聲說了一句話，你聽見了。舞台那邊，主持人好像在叫小宇的名字。",
+   c:[{l:"笑著招呼：「要試試奶茶嗎？」",n:"END",d:[5,0,10]},{l:"轉身回到店裡",n:"END",d:[-5,0,0]},{l:"放下湯勺，跑去舞台看小宇",n:"END",d:[10,0,0]}]},
+
+ c1:{y:2021,age:7,p:"國小教室",tod:"day",sc:"school",sp:["老師","下一位，小宇，跟大家說你的家鄉在哪裡？"],
+   t:"老師請每個人上台介紹自己的家鄉。輪到你了，全班都看著你。",
+   c:[{l:"「我是中和人。」",n:"c2",d:[0,0,0]},{l:"「我家在華新街，爺爺從緬甸來。」",n:"c2",d:[10,0,0]}]},
+ c2:{y:2023,age:9,p:"華新街・店門口騎樓",tod:"dusk",sc:"shop",sp:["爺爺","小宇，過來，爺爺教你一句。"],
+   t:"放學後你在店門口寫功課。爺爺說雲南話，媽媽說緬甸話，你只聽得懂一半。",
+   c:[{l:"放下作業過去學",n:"c3",d:[5,15,0],k:"word"},{l:"「我在寫功課啦！」",n:"c3",d:[0,0,0]}]},
+ c3:{y:2025,age:11,p:"華新街",tod:"day",sc:"street",sp:["同學","你家這條街好網美喔！哪一家最多人打卡？"],
+   t:"同學第一次來你家附近，一路拿手機拍招牌。",
+   f:"網紅與媒體讓更多人認識華新街，但介紹多半停在美食與拍照，很少談到住在這裡的人。",
+   c:[{l:"帶他們去網紅店排隊",n:"c4",d:[0,0,5]},{l:"帶他們去爺爺常坐的奶茶舖聽故事",n:"c4",d:[10,0,10],k:"seat"}]},
+ c4:{y:2026,age:12,p:"潑水節舞台",tod:"day",sc:"fest",meet:1,sp:["主持人","來，請這位緬甸小朋友上台，表演一下你們的傳統舞蹈！"],
+   t:"街上擠滿遊客。主持人拿著麥克風，指著人群裡的你。",
+   c:[{l:"上台，跳奶奶教的舞",n:"END",d:[10,0,0],k:"dance"},{l:"「我是台灣人。」然後還是上台",n:"END",d:[5,0,5]},{l:"搖頭，躲到人群後面",n:"END",d:[-5,0,0]}]},
+
+ d1:{y:2026,age:21,p:"捷運南勢角站",tod:"day",sc:"street",sp:["網紅影片","台北近郊最強異國美食街！十家必吃！"],
+   t:"你在捷運上滑到一支影片。今天剛好是潑水節，你和朋友決定去看看。",
+   c:[{l:"照網紅清單，一家一家吃",n:"d2",d:[0,-5,0],k:"list"},{l:"不看清單，隨便走走",n:"d2",d:[0,10,0]}]},
+ d2:{y:2026,age:21,p:"華新街口・騎樓",tod:"day",sc:"street",
+   t:"紅綠相間的招牌很上相。騎樓下坐著一位白髮阿伯，畫面剛好很有味道。",
+   c:[{l:"先問阿伯可不可以拍",n:"d3",d:[10,0,10],k:"story"},{l:"直接拍下來就走",n:"d3",d:[-5,0,0]}]},
+ d3:{y:2026,age:21,p:"早餐店",tod:"day",sc:"shop",sp:["朋友","她講話好好笑，是外勞嗎？"],
+   t:"你點了一碗魚湯麵。老闆娘的口音很特別，朋友湊過來小聲說：",
+   c:[{l:"「她可能住得比我們還久。」",n:"d4",d:[15,0,0]},{l:"跟著笑一下",n:"d4",d:[-10,0,0]},{l:"問老闆娘這碗麵怎麼做",n:"d4",d:[0,10,10]}]},
+ d4:{y:2026,age:21,p:"潑水節舞台",tod:"day",sc:"fest",meet:1,sp:["主持人","來，請這位緬甸小朋友上台！"],
+   t:"主持人把一個小男生叫上台。他看起來有點緊張，一直往人群裡找誰。",
+   c:[{l:"大聲幫他鼓掌加油",n:"d5",d:[5,0,10]},{l:"拍成短影片，配上異國音樂",n:"d5",d:[0,5,0]},{l:"心想：他會不會其實是台灣人？",n:"d5",d:[10,0,0]}]},
+ d5:{y:2026,age:21,p:"晚上・自己的房間",tod:"night",sc:"home",
+   t:"你打開 IG，準備發今天的照片。文案要怎麼寫？",
+   c:[{l:"「#異國美食 #泰好拍 #出國不用護照」",n:"END",d:[0,0,0]},{l:"「今天聽阿伯說了一個故事，原來這條街有六十年。」",n:"END",d:[10,0,5],k:"post"}]}
+};
+const ORDER={grandpa:["a1","a2","a3","a4","a5"],mom:["b1","b2","b3","b4","b5"],kid:["c1","c2","c3","c4"],tourist:["d1","d2","d3","d4","d5"]};
+
+function avatar(a,size){
+  const hair={short:`<path d="M18 26 Q18 12 32 12 Q46 12 46 26 Q40 19 32 19 Q24 19 18 26Z" fill="${a.hc}"/>`,
+    long:`<path d="M16 44 Q14 12 32 11 Q50 12 48 44 L44 44 Q46 22 32 20 Q20 22 21 44Z" fill="${a.hc}"/>`,
+    bun:`<circle cx="32" cy="9" r="6" fill="${a.hc}"/><path d="M18 27 Q18 13 32 13 Q46 13 46 27 Q40 20 32 20 Q24 20 18 27Z" fill="${a.hc}"/>`}[a.hair];
+  return `<svg viewBox="0 0 64 64" width="${size}" height="${size}" aria-hidden="true"><circle cx="32" cy="32" r="32" fill="${a.bg}"/>
+  <path d="M12 64 Q12 44 32 44 Q52 44 52 64Z" fill="${a.shirt}"/>${a.apron?'<path d="M24 50 H40 V64 H24Z" fill="#f4ece4"/>':''}
+  ${a.bag?'<path d="M18 50 L42 64" stroke="#3a2a1a" stroke-width="3"/>':''}
+  <rect x="28" y="38" width="8" height="8" fill="${a.skin}"/><circle cx="32" cy="28" r="13" fill="${a.skin}"/>${hair}
+  <circle cx="27" cy="29" r="1.6" fill="#2a1d18"/><circle cx="37" cy="29" r="1.6" fill="#2a1d18"/><path d="M28 35 Q32 38 36 35" stroke="#2a1d18" stroke-width="1.4" fill="none"/>
+  ${a.glasses?'<g fill="none" stroke="#2a1d18" stroke-width="1.2"><circle cx="27" cy="29" r="4"/><circle cx="37" cy="29" r="4"/><path d="M31 29h2"/></g>':''}
+  ${a.camera?'<rect x="36" y="50" width="12" height="8" rx="1.5" fill="#222"/><circle cx="42" cy="54" r="2.4" fill="#888"/>':''}</svg>`;
+}
+const NPCAV={"父親":{skin:"#d9a27c",hair:"short",hc:"#2a1d18",shirt:"#6b5a4a",bg:"#4a3a2e"},"工頭":{skin:"#c98f68",hair:"short",hc:"#111",shirt:"#7d8a96",bg:"#3c4650"},
+ "老張":{skin:"#d9a27c",hair:"short",hc:"#444",shirt:"#8a5a3a",bg:"#4a3a2e"},"兒子":{skin:"#e8b48e",hair:"short",hc:"#1f1612",shirt:"#4a6fa5",bag:1,bg:"#2c3e5c"},
+ "大學生":ROLES.tourist.av,"先生":{skin:"#d9a27c",hair:"short",hc:"#1f1612",shirt:"#4a6a5a",bg:"#2f4a3e"},"婆婆":{skin:"#d9a27c",hair:"bun",hc:"#bbb",shirt:"#7a3a5a",bg:"#4a2a3a"},
+ "承辦人員":{skin:"#f0c7a4",hair:"short",hc:"#2a1d18",shirt:"#ddd",glasses:1,bg:"#555"},"家長":{skin:"#f0c7a4",hair:"long",hc:"#4a2a1a",shirt:"#9a6aa5",bg:"#4a2a5a"},
+ "遊客":{skin:"#f0c7a4",hair:"short",hc:"#4a2a1a",shirt:"#4a90a5",camera:1,bg:"#2c4a5c"},"老師":{skin:"#f0c7a4",hair:"long",hc:"#2a1d18",shirt:"#5a7a5a",glasses:1,bg:"#3a4a3a"},
+ "爺爺":ROLES.grandpa.av,"同學":{skin:"#f0c7a4",hair:"short",hc:"#2a1d18",shirt:"#e07a5f",bag:1,bg:"#5a2a20"},"主持人":{skin:"#e2ad85",hair:"short",hc:"#111",shirt:"#c8341f",bg:"#5a1a10"},
+ "朋友":{skin:"#f0c7a4",hair:"long",hc:"#3a2418",shirt:"#d98ab0",bg:"#5a2a40"},"網紅影片":{skin:"#f0c7a4",hair:"bun",hc:"#d9a03a",shirt:"#ff5a7a",camera:1,bg:"#5a1a30"}};
+function banner(n,me,npc){
+  const SK={night:["#141a33","#33395f"],dawn:["#f3a97e","#f9dcc0"],day:["#7fc6ec","#d6effa"],dusk:["#d9694f","#f1c08a"]}[n.tod];
+  const SC={shop:`<rect x="60" y="40" width="200" height="110" fill="#5a463c"/><rect x="80" y="60" width="50" height="40" fill="#ffd77a" opacity=".85"/><rect x="190" y="40" width="22" height="80" fill="#c8341f"/><rect x="330" y="60" width="180" height="90" fill="#4c5a52"/><rect x="480" y="50" width="20" height="70" fill="#1d6b55"/>`,
+    street:`<rect x="20" y="50" width="120" height="100" fill="#5a463c"/><rect x="150" y="30" width="130" height="120" fill="#4c5a52"/><rect x="290" y="60" width="110" height="90" fill="#6a564a"/><rect x="410" y="40" width="150" height="110" fill="#4c4a5a"/>${[60,200,330,470].map((x,i)=>`<rect x="${x}" y="45" width="18" height="70" fill="${['#c8341f','#1d6b55','#e2a62b','#c8341f'][i]}"/>`).join('')}`,
+    fest:`<rect x="20" y="50" width="120" height="100" fill="#5a463c"/><rect x="430" y="40" width="140" height="110" fill="#4c5a52"/><rect x="190" y="95" width="200" height="16" fill="#8a3a2a"/><path d="M10 40 Q300 90 590 40" stroke="#333" fill="none"/>${Array.from({length:10},(_,i)=>`<ellipse cx="${40+i*58}" cy="${48+Math.sin(i/9*Math.PI)*20}" rx="7" ry="9" fill="#e2553f"/>`).join('')}${Array.from({length:14},(_,i)=>`<circle cx="${30+i*40}" cy="${120+((i*37)%20)}" r="3" fill="#7fd0ff" opacity=".8"><animate attributeName="cy" values="${110+((i*37)%20)};${150};${110+((i*37)%20)}" dur="${1.2+(i%4)*.3}s" repeatCount="indefinite"/></circle>`).join('')}`,
+    home:`<rect x="0" y="0" width="600" height="160" fill="#3a2e28" opacity=".55"/><rect x="380" y="25" width="120" height="80" fill="${n.tod==='night'?'#141a33':'#9fd2ee'}" stroke="#6a5446" stroke-width="6"/><rect x="60" y="110" width="260" height="14" fill="#7a5a44"/>`,
+    school:`<rect x="0" y="0" width="600" height="160" fill="#c9d7c4" opacity=".7"/><rect x="140" y="20" width="320" height="80" fill="#2f4a3a" stroke="#8a6a4a" stroke-width="5"/><text x="300" y="68" text-anchor="middle" fill="#f4ece4" font-size="20" font-family="LXGW WenKai TC,serif">我的家鄉</text>`,
+    office:`<rect x="0" y="0" width="600" height="160" fill="#d8dcd8" opacity=".7"/><rect x="60" y="100" width="480" height="20" fill="#8a8f96"/><rect x="250" y="30" width="100" height="40" fill="#c8341f"/><text x="300" y="56" text-anchor="middle" fill="#fff" font-size="16" font-family="Noto Sans TC,sans-serif">0 4 7</text>`,
+    site:`<rect x="60" y="30" width="16" height="120" fill="#e2a62b"/><rect x="60" y="30" width="260" height="10" fill="#e2a62b"/><rect x="380" y="70" width="180" height="80" fill="#8a8f96"/><rect x="400" y="90" width="40" height="30" fill="#5a5f66"/>`,
+    airport:`<rect x="0" y="80" width="600" height="70" fill="#9aa4ae"/><path d="M380 40 l70 10 l30 -8 l8 6 l-26 12 l-10 22 l-10 -2 l2 -18 l-60 -8z" fill="#f4f4f4"/>`}[n.sc];
+  return `<svg viewBox="0 0 600 190" role="img" aria-label="${n.p}"><defs><linearGradient id="gsky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${SK[0]}"/><stop offset="1" stop-color="${SK[1]}"/></linearGradient></defs>
+  <rect width="600" height="190" fill="url(#gsky)"/><g class="cloud" opacity=".5"><ellipse cx="0" cy="30" rx="40" ry="10" fill="#fff"/><ellipse cx="200" cy="18" rx="30" ry="8" fill="#fff"/></g>
+  ${SC}<rect y="150" width="600" height="40" fill="#3b3533"/>
+  <g class="me"><g transform="translate(150 118)">${avatar(me,64).replace('<svg','<svg x="0" y="0"')}</g></g>
+  ${npc?`<g class="other"><g transform="translate(390 118)">${avatar(npc,64).replace('<svg','<svg x="0" y="0"')}</g></g>`:''}</svg>`;
+}
+let G=null;
+function loadCards(){try{return JSON.parse(localStorage.getItem('hx-cards')||'[]')}catch(e){return[]}}
+function saveCards(a){try{localStorage.setItem('hx-cards',JSON.stringify(a))}catch(e){}}
+function loadDone(){try{return JSON.parse(localStorage.getItem('hx-done')||'[]')}catch(e){return[]}}
+let OWNED=loadCards(),DONE=loadDone(),FRESH=null;
+const groot=document.getElementById('game-root');
+function shelf(){return `<div class="cardshelf"><span class="gmuted">街坊記憶卡 ${OWNED.length} / 12（四個角色都玩過才收集得齊）</span>
+  <div class="shelf">${Object.entries(CARDS).map(([k,c])=>OWNED.includes(k)?`<div class="mem got${FRESH===k?' new':''}" style="background:${c.c}" title="${c.d}">${c.n}</div>`:`<div class="mem">？</div>`).join('')}</div></div>`}
+function renderPick(){
+  G=null;
+  groot.innerHTML=`<div class="pick"><p class="eyebrow" style="color:var(--gold)">成為緬甸街華僑</p><h3>同一個下午，四種人生。你想成為誰？</h3>
+  <div class="pickgrid">${Object.entries(ROLES).map(([k,r])=>`<button class="rolecard" data-role="${k}">${avatar(r.av,56)}<b>${r.name}</b>
+  <span class="gmuted">${r.gen}・${r.rel}</span><span class="tagline">${r.tag}</span>${DONE.includes(k)?'<span class="done">✓ 已走完</span>':''}</button>`).join('')}</div>${shelf()}</div>`;
+  groot.querySelectorAll('[data-role]').forEach(b=>b.onclick=()=>startRole(b.dataset.role));
+}
+function startRole(k){const r=ROLES[k];G={k,r,st:[...r.init],log:[],cards:[],node:r.start};renderNode();groot.scrollIntoView({behavior:'smooth',block:'start'})}
+function statsHTML(){return G.r.stats.map((n,i)=>`<div class="stat"><span>${n}</span><span class="m"><i style="width:${G.st[i]}%;background:${['var(--gold)','var(--jade)','var(--red)'][i]}"></i></span><b>${G.st[i]}</b></div>`).join('')}
+function sideL(){const r=G.r,ord=ORDER[G.k],idx=ord.indexOf(G.node);const n=NODES[G.node]||{};
+  return `<div class="gp idcard"><h4>身分紀錄</h4>${avatar(r.av,64)}<span class="nm">${r.name}</span>
+  <dl><dt>身分</dt><dd>${r.gen}</dd><dt>出生</dt><dd>${r.born}</dd><dt>關係</dt><dd>${r.rel}</dd>${n.y?`<dt>現在</dt><dd>${n.y} 年・${n.age} 歲</dd>`:''}</dl>
+  <h4 style="margin-top:8px">狀態</h4>${statsHTML()}
+  <h4 style="margin-top:10px">人生軸</h4><div class="lifeline">${ord.map((x,i)=>`<span class="${i<idx||idx<0?'past':i===idx?'now':''}" title="${NODES[x].y}"></span>`).join('')}</div></div>`}
+function sideR(){return `<div class="gp"><h4>人生紀錄</h4><div class="log" id="glog">${G.log.length?G.log.map(e=>`<div><time>${e.y}</time><span>${e.l}</span></div>`).join(''):'<span class="gmuted">你的選擇會記在這裡。</span>'}</div>
+  <h4 style="margin-top:12px">這次拿到的記憶卡</h4><div class="minicards">${G.cards.length?G.cards.map(k=>`<span style="background:${CARDS[k].c}" title="${CARDS[k].d}">${CARDS[k].n}</span>`).join(''):'<span class="gmuted">還沒有</span>'}</div></div>`}
+function renderNode(){
+  if(G.node==='END')return renderEnd();
+  const n=NODES[G.node],npc=n.sp&&NPCAV[n.sp[0]];
+  groot.innerHTML=`<div class="play">${sideL()}<div class="gp center"><div class="banner">${banner(n,G.r.av,npc)}</div>
+  <div class="when"><b>${n.y}</b><span>${n.age} 歲・${n.p}</span></div>
+  <p class="gscene" id="gscene"></p>
+  ${n.sp?`<div class="say">${avatar(npc||{skin:'#ccc',hair:'short',hc:'#333',shirt:'#666',bg:'#444'},44)}<div class="bub"><span class="who">${n.sp[0]}</span>${n.sp[1]}</div></div>`:''}
+  ${n.f?`<p class="gfact"><b>專題背景</b>・${n.f}</p>`:''}
+  ${n.meet?`<p class="gfact" style="border-color:var(--gold)"><b>交會時刻</b>・這個下午，另外三個角色也在這條街上。</p>`:''}
+  <div class="gchoices">${n.c.map((c,i)=>`<button data-c="${i}">${c.l}${c.k?'<small>✦ 可能拿到記憶卡</small>':''}</button>`).join('')}</div></div>${sideR()}</div>`;
+  type(document.getElementById('gscene'),n.t);
+  groot.querySelectorAll('[data-c]').forEach(b=>b.onclick=()=>choose(n,n.c[+b.dataset.c]));
+}
+function toast(msg){const t=document.createElement('div');t.className='toast';t.textContent=msg;groot.appendChild(t);setTimeout(()=>t.remove(),1900)}
+function choose(n,c){
+  const parts=[];c.d.forEach((v,i)=>{if(v){G.st[i]=Math.max(0,Math.min(100,G.st[i]+v));parts.push(`${G.r.stats[i]} ${v>0?'+':''}${v}`)}});
+  G.log.push({y:n.y,l:c.l.replace(/[「」]/g,'')});FRESH=null;
+  if(c.k){G.cards.push(c.k);if(!OWNED.includes(c.k)){OWNED.push(c.k);saveCards(OWNED);FRESH=c.k}parts.push('獲得記憶卡「'+CARDS[c.k].n+'」')}
+  G.node=c.n;renderNode();if(parts.length)toast(parts.join('　'));
+}
+function renderEnd(){
+  const r=G.r,b=G.st[0],lv=b>=r.th[0]?0:b>=r.th[1]?1:2,title=['找到了自己的位置','還在路上','站在邊緣'][lv];
+  if(!DONE.includes(G.k)){DONE.push(G.k);try{localStorage.setItem('hx-done',JSON.stringify(DONE))}catch(e){}}
+  const others=Object.entries(ROLES).filter(([k])=>k!==G.k);
+  groot.innerHTML=`<div class="play">${sideL()}<div class="gp center ending"><div class="banner">${banner({tod:'dusk',sc:'fest',p:'潑水節的傍晚'},r.av,null)}</div>
+  <p class="eyebrow" style="color:var(--gold);margin-top:12px">結局・${r.name}</p><h3>${title}</h3>
+  <p class="gscene" id="gscene"></p>
+  <p class="gfact">${r.stats[0]} ${b} / 100。選擇沒有對錯，這只是同一條街上，另一個人的人生。</p>
+  <h4 style="margin:16px 0 0;font-size:12px;letter-spacing:.15em;color:var(--gold)">同一個下午，其他人看見的是……</h4>
+  <div class="cross">${others.map(([k,o])=>`<button data-role="${k}">${avatar(o.av,40)}<span><b>${o.name}</b><br><q>${o.meet}</q></span></button>`).join('')}</div>
+  <div class="gbtns"><button class="gbtn alt" id="gback">回到角色選擇</button></div>${shelf()}</div>${sideR()}</div>`;
+  type(document.getElementById('gscene'),r.end[lv]);
+  if(lv===0)setTimeout(splash,400);
+  groot.querySelectorAll('[data-role]').forEach(x=>x.onclick=()=>startRole(x.dataset.role));
+  document.getElementById('gback').onclick=renderPick;
+}
+renderPick();
+
+
+/* ---------- 看見華新街：相簿 ---------- */
+const PHOTOS=[
+  {c:"飲食",t:"一碗魚湯麵的特寫，湯面上的香菜和脆豆",r:"4/5",tip:"從正上方或 45 度拍，自然光最好"},
+  {c:"老店",t:"掛了幾十年的老招牌",r:"4/3",tip:"可以請老闆說說招牌的故事，寫進說明"},
+  {c:"人物",t:"一雙正在手拉奶茶的手",r:"3/4",tip:"只拍手也能說故事，比較不用擔心肖像權"},
+  {c:"街景",t:"清晨開店前，還沒醒的華新街",r:"16/9",tip:"早上六點前後拍，人少、光線柔和"},
+  {c:"節慶",t:"潑水節，水花濺起的那一瞬間",r:"1/1",tip:"用連拍，注意相機防水"},
+  {c:"飲食",t:"雲南米干和一盤小菜",r:"1/1",tip:""},
+  {c:"老店",t:"店裡牆上掛的老照片",r:"3/4",tip:"翻拍時避開玻璃反光"},
+  {c:"人物",t:"祖孫一起顧店的背影",r:"4/3",tip:"拍背影或側面，記得先徵得同意"},
+  {c:"街景",t:"招牌林立的街道全景",r:"16/9",tip:"站在街口稍高的地方拍"},
+  {c:"飲食",t:"被說「很臭」卻是家鄉味的豌豆粉",r:"4/3",tip:""},
+  {c:"節慶",t:"點燈節，一盞一盞亮起的燈",r:"3/4",tip:"傍晚藍調時刻拍最好看"},
+  {c:"老店",t:"凌晨三點，正在熬湯的廚房",r:"4/5",tip:"需要事先跟店家約好"},
+  {c:"人物",t:"長輩在騎樓下喝茶聊天",r:"4/3",tip:"先聊天再拍，畫面會比較自然"},
+  {c:"街景",t:"華新街的路牌",r:"1/1",tip:""},
+  {c:"老店",t:"南洋雜貨店的貨架",r:"3/4",tip:"拍出茶葉、香料、緬文包裝的細節"},
+  {c:"節慶",t:"緬甸寺廟裡的佛像與供品",r:"4/5",tip:"拍攝前先詢問是否可以拍照"},
+  {c:"街景",t:"傍晚燈亮起來的街",r:"4/3",tip:""},
+  {c:"飲食",t:"早餐桌上的一套家鄉早點",r:"16/9",tip:""}
+];
+const CATCOL={"飲食":["#e2a62b","#c8341f"],"老店":["#8b6f62","#2a1d18"],"人物":["#1d6b55","#0f3d30"],"街景":["#4a6fa5","#1b2340"],"節慶":["#c8341f","#7a1a10"]};
+const ICO='<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="4"/></svg>';
+let galFilter="全部",galList=[],lbIdx=0;
+const phBg=c=>`background:linear-gradient(135deg,${CATCOL[c][0]},${CATCOL[c][1]})`;
+function renderChips(){const cats=["全部",...Object.keys(CATCOL)];
+  document.getElementById('chips').innerHTML=cats.map(c=>`<button data-cat="${c}" aria-pressed="${c===galFilter}">${c}<b>${c==='全部'?PHOTOS.length:PHOTOS.filter(p=>p.c===c).length}</b></button>`).join('');
+  document.querySelectorAll('#chips button').forEach(b=>b.onclick=()=>{galFilter=b.dataset.cat;renderChips();renderGrid()})}
+function renderGrid(){galList=PHOTOS.filter(p=>galFilter==="全部"||p.c===galFilter);
+  document.getElementById('masonry').innerHTML=galList.map((p,i)=>`<button class="ph" data-i="${i}" style="animation-delay:${i*0.05}s">
+    <span class="img" style="aspect-ratio:${p.r};${phBg(p.c)}">${ICO}<span class="cat">${p.c}</span><span class="pend">待上傳</span></span>
+    <span class="cap">${p.t}</span></button>`).join('');
+  document.querySelectorAll('#masonry .ph').forEach(b=>b.onclick=()=>openLB(+b.dataset.i))}
+const lb=document.getElementById('lightbox');
+function showLB(){const p=galList[lbIdx],img=document.getElementById('lbImg');
+  img.style.cssText=`aspect-ratio:${p.r};${phBg(p.c)}`;img.innerHTML=ICO;img.style.animation='none';void img.offsetWidth;img.style.animation='';
+  document.getElementById('lbCap').innerHTML=`${p.t}<small>${p.c}・${lbIdx+1} / ${galList.length}${p.tip?'・拍攝建議：'+p.tip:''}</small>`}
+function openLB(i){lbIdx=i;lb.hidden=false;showLB();document.getElementById('lbClose').focus()}
+function closeLB(){lb.hidden=true}
+document.getElementById('lbClose').onclick=closeLB;
+document.getElementById('lbPrev').onclick=()=>{lbIdx=(lbIdx-1+galList.length)%galList.length;showLB()};
+document.getElementById('lbNext').onclick=()=>{lbIdx=(lbIdx+1)%galList.length;showLB()};
+lb.addEventListener('click',e=>{if(e.target===lb)closeLB()});
+document.addEventListener('keydown',e=>{if(lb.hidden)return;if(e.key==='Escape')closeLB();if(e.key==='ArrowLeft')document.getElementById('lbPrev').click();if(e.key==='ArrowRight')document.getElementById('lbNext').click()});
+(function(){const cmp=document.getElementById('compare'),r=document.getElementById('cmpRange');
+  r.addEventListener('input',()=>cmp.style.setProperty('--x',r.value+'%'))})();
+renderChips();renderGrid();
+
+/* ---------- 白天／夜晚對照 ---------- */
+(function(){
+  const PAIRS=[{n:'街口',tip:'站在華新街口，拍整條街往裡延伸'},{n:'奶茶舖',tip:'對著同一家店的門口'},{n:'點燈的街',tip:'點燈節期間，拍掛滿燈的街道'}];
+  function scene(night,k){const W=800,H=350,G=290;
+    const sky=night?'<linearGradient id="cs'+k+night+'" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#141a3c"/><stop offset="1" stop-color="#3a2e5a"/></linearGradient>':'<linearGradient id="cs'+k+night+'" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8ccbec"/><stop offset="1" stop-color="#e9f4f8"/></linearGradient>';
+    let g='<defs>'+sky+'<radialGradient id="cg'+k+night+'"><stop offset="0" stop-color="#ffcf6a" stop-opacity=".9"/><stop offset="1" stop-color="#ffcf6a" stop-opacity="0"/></radialGradient></defs><rect width="800" height="350" fill="url(#cs'+k+night+')"/>';
+    g+=night?'<circle cx="680" cy="60" r="22" fill="#f4efd8"/>'+Array.from({length:20},(_,i)=>`<circle cx="${(i*97)%800}" cy="${(i*41)%120}" r="1.3" fill="#fff" opacity=".7"/>`).join(''):'<circle cx="120" cy="62" r="28" fill="#fff6d0"/><ellipse cx="560" cy="60" rx="46" ry="13" fill="#fff"/><ellipse cx="540" cy="50" rx="22" ry="13" fill="#fff"/>';
+    const FAC=['#e7d8c3','#cdd7c8','#ead0b9','#d8cfc4','#e0c9b4','#c9d3d6','#ead8c0'],SC=['#c8341f','#1d6b55','#e2a62b'],TX=[['奶','茶'],['米','干'],['雜','貨'],['小','吃'],['茶','室'],['魚','湯'],['金','飾']];
+    const off=k*2;let signs='';
+    for(let i=0;i<7;i++){const x=i*116-8,w=112,f=3+((i+off)%3),top=G-50-f*36,c=FAC[(i+off)%7];
+      g+=`<rect x="${x}" y="${top}" width="${w}" height="${G-top}" fill="${night?'#3a3550':c}"/>`;
+      for(let r=0;r<f;r++){const lit=!night||((i*3+r+k)%4!==0);g+=`<rect x="${x+10}" y="${top+8+r*36}" width="${w-20}" height="20" fill="${night?(lit?'#ffcf6a':'#2a2640'):'#bcd4dd'}"/>`}
+      g+=`<rect x="${x+6}" y="${G-50}" width="${w-12}" height="50" fill="${night?'#ffbf5a':'#3a2e2a'}" opacity="${night?.85:1}"/><path d="M${x+4} ${G-50} h${w-8} l-6 9 h-${w-20}z" fill="${SC[(i+off)%3]}"/>`;
+      const t=TX[(i+off)%7];signs+=`<g>${night?`<circle cx="${x+w+2}" cy="${top+30}" r="28" fill="url(#cg${k}${night})"/>`:''}<rect x="${x+w-9}" y="${top+10}" width="22" height="44" rx="2" fill="${SC[(i+off)%3]}"/>${t.map((ch,j)=>`<text x="${x+w+2}" y="${top+28+j*18}" text-anchor="middle" font-size="14" font-weight="900" fill="${night?'#fff3c0':'#fff6e6'}" font-family="Noto Serif TC,serif">${ch}</text>`).join('')}</g>`}
+    g+=signs+`<rect y="${G}" width="800" height="60" fill="${night?'#2a2638':'#6d645e'}"/><path d="M0 325 H800" stroke="${night?'#5a5470':'#a69a8e'}" stroke-width="3" stroke-dasharray="30 22"/>`;
+    if(k===2||night){g+=`<path d="M0 120 Q400 170 800 120" stroke="${night?'#111':'#555'}" stroke-width="1.5" fill="none"/>`+Array.from({length:13},(_,i)=>{const x=30+i*62,y=124+Math.sin(i/12*Math.PI)*24;return `${night?`<circle cx="${x}" cy="${y+10}" r="20" fill="url(#cg${k}${night})"/>`:''}<ellipse cx="${x}" cy="${y+10}" rx="8" ry="11" fill="${i%3===1?'#e2a62b':'#d9412b'}" opacity="${night?1:.85}"/>`}).join('')}
+    return `<svg viewBox="0 0 800 350" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${g}</svg>`}
+  const day=document.getElementById('cmpDay'),night=document.getElementById('cmpNight'),pb=document.getElementById('cmpPairs');let cur=0;
+  function show(k){cur=k;day.querySelector('svg')?.remove();night.querySelector('svg')?.remove();
+    day.insertAdjacentHTML('afterbegin',scene(0,k));night.insertAdjacentHTML('afterbegin',scene(1,k));
+    document.getElementById('hintDay').textContent=`${PAIRS[k].n}・白天（待拍攝）`;document.getElementById('hintNight').textContent=`${PAIRS[k].n}・夜晚（待拍攝）`;
+    pb.innerHTML=PAIRS.map((p,i)=>`<button data-p="${i}" aria-pressed="${i===k}" title="${p.tip}">${p.n}</button>`).join('');
+    pb.querySelectorAll('button').forEach(b=>b.onclick=()=>show(+b.dataset.p))}
+  show(0);
+})();
+
+/* 分頁切換：#gallery 顯示相簿，其餘顯示主頁 */
+(function(){const home=document.getElementById('home'),gal=document.getElementById('gallery'),gl=document.querySelector('nav.top a.navgal');
+  function route(){const g=location.hash==='#gallery';home.hidden=g;gal.hidden=!g;gl.classList.toggle('active',g);
+    if(g){window.scrollTo(0,0);renderGrid()}else if(location.hash){const t=document.getElementById(location.hash.slice(1));if(t)requestAnimationFrame(()=>t.scrollIntoView())}}
+  window.addEventListener('hashchange',route);route()})();
+
+/* ---------- 一條街的六十年 ---------- */
+(function(){
+  const svg=document.getElementById('streetsvg');if(!svg)return;
+  const rnd=(i,k)=>{const x=Math.sin(i*91.7+k*12.9)*43758.5;return x-Math.floor(x)};
+  const GROUND=392;
+  // ---- 天空與遠景
+  let h=`<defs>
+    <linearGradient id="skyg" x1="0" y1="0" x2="0" y2="1"><stop id="sk1" offset="0" stop-color="#9ccfe8"/><stop id="sk2" offset="1" stop-color="#f3e2c4"/></linearGradient>
+    <linearGradient id="hill1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7fa38a"/><stop offset="1" stop-color="#a9c2a4"/></linearGradient>
+    <linearGradient id="hill2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5f8a6a"/><stop offset="1" stop-color="#7fa07a"/></linearGradient>
+    <radialGradient id="glow"><stop offset="0" stop-color="#ffd27a" stop-opacity=".9"/><stop offset="1" stop-color="#ffd27a" stop-opacity="0"/></radialGradient>
+    <pattern id="tile" width="8" height="6" patternUnits="userSpaceOnUse"><rect width="8" height="6" fill="#5b4a44"/><path d="M0 5h8" stroke="#463833" stroke-width="1.2"/></pattern>
+    <pattern id="brick" width="12" height="8" patternUnits="userSpaceOnUse"><rect width="12" height="8" fill="#b5654a"/><path d="M0 7.5h12M6 0v4M0 4h12M12 4v4" stroke="#9a5440" stroke-width=".8"/></pattern>
+    <pattern id="grille" width="6" height="10" patternUnits="userSpaceOnUse"><rect width="6" height="10" fill="none"/><path d="M3 0v10" stroke="#3a3a3a" stroke-width="1"/></pattern>
+  </defs>
+  <rect width="800" height="460" fill="url(#skyg)"/>
+  <circle id="sun" cx="660" cy="80" r="30" fill="#fff4d0" opacity=".9" class="tr"/>
+  <g class="clouds" opacity=".85">${[[80,70,1],[360,50,.8],[560,110,1.1]].map(([x,y,s],i)=>`<g class="cloud c${i}" transform="translate(${x} ${y}) scale(${s})"><ellipse cx="0" cy="0" rx="38" ry="12" fill="#fff"/><ellipse cx="-16" cy="-8" rx="18" ry="12" fill="#fff"/><ellipse cx="14" cy="-10" rx="20" ry="14" fill="#fff"/></g>`).join('')}</g>
+  <path d="M0 250 C110 180 200 210 300 225 S470 170 560 205 S720 190 800 215 V330 H0Z" fill="url(#hill1)"/>
+  <path d="M0 290 C140 245 250 275 360 270 S560 240 660 262 S760 255 800 262 V340 H0Z" fill="url(#hill2)"/>`;
+  // ---- 工廠（遠景）
+  h+=`<g id="factory" class="tr">${[[600,270,70],[680,280,60]].map(([x,y,w])=>`<rect x="${x}" y="${y}" width="${w}" height="${330-y}" fill="#9aa1a8"/><path d="M${x} ${y} l${w/3} -12 v12 l${w/3} -12 v12 l${w/3} -12 v12" fill="#9aa1a8"/><rect x="${x+w-14}" y="${y-48}" width="9" height="48" fill="#7d848c"/><circle class="smoke" cx="${x+w-10}" cy="${y-56}" r="7" fill="#e6e8e6"/><circle class="smoke s2" cx="${x+w-10}" cy="${y-56}" r="6" fill="#e6e8e6"/>`).join('')}</g>`;
+  // ---- 稻田
+  h+=`<g id="fields" class="tr"><rect x="0" y="318" width="800" height="74" fill="#8fb36a"/>${Array.from({length:9},(_,i)=>`<path d="M${i*100-40} 392 L${i*100+30} 318" stroke="#7ba15a" stroke-width="2"/>`).join('')}${Array.from({length:60},(_,i)=>`<path d="M${(i*37)%800} ${330+(i*13)%56} q2 -7 4 0" stroke="#5e8a46" stroke-width="1.6" fill="none"/>`).join('')}</g>`;
+  // ---- 電線桿
+  h+=`<g id="poles" class="tr">${[40,300,560].map(x=>`<rect x="${x}" y="200" width="6" height="${GROUND-200}" fill="#6a5a50"/><rect x="${x-14}" y="210" width="34" height="4" fill="#6a5a50"/>`).join('')}<path d="M-10 214 Q170 240 346 214 Q470 236 606 214 Q720 236 810 214" stroke="#3a3330" stroke-width="1.2" fill="none"/></g>`;
+  // ---- 舊平房（1960 以前）
+  const oldHouse=(x,w)=>`<g><rect x="${x}" y="${GROUND-58}" width="${w}" height="58" fill="url(#brick)"/><path d="M${x-10} ${GROUND-56} L${x+w/2} ${GROUND-88} L${x+w+10} ${GROUND-56}Z" fill="url(#tile)"/><rect x="${x+w/2-9}" y="${GROUND-34}" width="18" height="34" fill="#5a3a28"/><rect x="${x+10}" y="${GROUND-44}" width="16" height="14" fill="#f3d9a0"/><rect x="${x+w-26}" y="${GROUND-44}" width="16" height="14" fill="#f3d9a0"/></g>`;
+  h+=`<g id="old" class="tr">${oldHouse(70,90)}${oldHouse(330,80)}${oldHouse(560,96)}<g><ellipse cx="250" cy="300" rx="34" ry="30" fill="#4f7a4a"/><rect x="246" y="320" width="8" height="${GROUND-320}" fill="#6a4a30"/></g><g><ellipse cx="480" cy="310" rx="26" ry="24" fill="#567f4e"/><rect x="477" y="326" width="6" height="${GROUND-326}" fill="#6a4a30"/></g></g>`;
+  // ---- 1970 年代 2-3 層樓
+  const midHouse=(x,w,f,c)=>{let g=`<rect x="${x}" y="${GROUND-f*44}" width="${w}" height="${f*44}" fill="${c}"/><rect x="${x-3}" y="${GROUND-f*44-6}" width="${w+6}" height="6" fill="#6b625c"/>`;
+    for(let k=1;k<f;k++)g+=`<rect class="win" x="${x+10}" y="${GROUND-k*44-34}" width="${w-20}" height="20" fill="#cfe3ea"/><rect x="${x+10}" y="${GROUND-k*44-34}" width="${w-20}" height="20" fill="url(#grille)"/>`;
+    g+=`<rect x="${x+8}" y="${GROUND-36}" width="${w-16}" height="36" fill="#4a3d36"/><rect x="${x+8}" y="${GROUND-36}" width="${w-16}" height="6" fill="#8a7a6a"/>`;return `<g>${g}</g>`};
+  h+=`<g id="mid" class="tr">${midHouse(150,90,3,'#c9bba5')}${midHouse(250,80,2,'#b9c2b0')}${midHouse(420,100,3,'#d1c2a8')}${midHouse(680,90,2,'#c2b8a8')}</g>`;
+  // ---- 騎樓店屋（1990 年代以後）
+  const SIGNS=[['奶茶','#c8341f'],['米干','#1d6b55'],['雜貨','#e2a62b'],['魚湯麵','#c8341f'],['小吃','#1d6b55'],['茶室','#e2a62b'],['豌豆粉','#1d6b55'],['金飾','#c8341f']];
+  const FAC=['#e7d8c3','#cdd7c8','#ead0b9','#d8cfc4','#e0c9b4','#c9d3d6','#ead8c0','#d4c4b4'];
+  const shop=(i,x,w,f)=>{const top=GROUND-60-f*42,c=FAC[i%FAC.length],[st,sc]=SIGNS[i%SIGNS.length];
+    let g=`<rect x="${x}" y="${top}" width="${w}" height="${GROUND-top}" fill="${c}"/>`;
+    g+=`<rect x="${x+w*.62}" y="${top-26}" width="${w*.26}" height="26" fill="#d9d9d6"/><ellipse cx="${x+w*.75}" cy="${top-26}" rx="${w*.13}" ry="4" fill="#ececea"/>`;
+    for(let k=0;k<f;k++){const y=top+10+k*42;
+      g+=`<rect class="win" x="${x+8}" y="${y}" width="${w-16}" height="24" fill="#bcd4dd"/><rect x="${x+8}" y="${y}" width="${w-16}" height="24" fill="url(#grille)"/>`;
+      if(k%2===0)g+=`<rect x="${x+4}" y="${y+24}" width="${w-8}" height="4" fill="#7a6a5e"/>${[0,1,2].map(j=>`<circle cx="${x+14+j*((w-28)/2)}" cy="${y+22}" r="5" fill="#5f8f5a"/>`).join('')}`;
+      if(k===1&&i%3===0)g+=`<rect x="${x+w-26}" y="${y+4}" width="16" height="12" fill="#e8e8e4" stroke="#aaa"/>`; }
+    // 騎樓
+    const ay=GROUND-60;
+    g+=`<rect x="${x}" y="${ay}" width="${w}" height="8" fill="#a58f7c"/><rect x="${x+6}" y="${ay+8}" width="${w-12}" height="52" fill="#3a2e2a"/>
+      <rect class="win" x="${x+12}" y="${ay+14}" width="${w-24}" height="30" fill="#ffd77a" opacity=".85"/>
+      <rect x="${x}" y="${ay+8}" width="7" height="52" fill="#b8a492"/><rect x="${x+w-7}" y="${ay+8}" width="7" height="52" fill="#b8a492"/>
+      <path d="M${x+4} ${ay+8} h${w-8} l-6 10 h-${w-20}z" fill="${sc}" opacity=".9"/>`;
+    // 直立招牌
+    const chars=[...st],sh=chars.length*17+10;
+    SIGNL.push(`<g class="shopsign"><rect x="${x+w-4}" y="${top+14}" width="22" height="${sh}" rx="2" fill="${sc}"/>${chars.map((ch,j)=>`<text x="${x+w+7}" y="${top+30+j*17}" text-anchor="middle" font-size="14" font-weight="900" fill="#fff6e6" font-family="Noto Serif TC,serif">${ch}</text>`).join('')}</g>`);
+    return `<g>${g}</g>`};
+  const SIGNL=[];
+  const SH=[[0,6,96,4],[1,108,84,3],[2,198,92,5],[3,296,100,4],[4,402,86,3],[5,494,96,5],[6,596,88,4],[7,690,104,3]];
+  const SHB=SH.map(a=>shop(...a)).join('');h+=`<g id="shops" class="tr">${SHB}${SIGNL.join('')}</g>`;
+  // ---- 地面
+  h+=`<rect y="${GROUND}" width="800" height="${460-GROUND}" fill="#6d645e"/><rect y="${GROUND}" width="800" height="8" fill="#8a807a"/><path d="M0 432 H800" stroke="#a69a8e" stroke-width="3" stroke-dasharray="30 22"/>`;
+  // ---- 機車
+  const moto=(x,c)=>`<g transform="translate(${x} ${GROUND+30})"><circle cx="-14" cy="0" r="7" fill="#2a2a2a"/><circle cx="16" cy="0" r="7" fill="#2a2a2a"/><path d="M-18 -6 Q-6 -20 10 -14 L18 -4 Z" fill="${c}"/><rect x="-6" y="-18" width="16" height="5" rx="2" fill="#3a3a3a"/><path d="M14 -10 l6 -14" stroke="#3a3a3a" stroke-width="2.5"/></g>`;
+  h+=`<g id="motos" class="tr">${moto(150,'#4a6fa5')}${moto(360,'#c8341f')}${moto(640,'#e2a62b')}</g>`;
+  // ---- 拱門與燈籠
+  h+=`<g id="arch" class="tr"><rect x="160" y="96" width="14" height="${GROUND-96}" fill="#b42e1c"/><rect x="626" y="96" width="14" height="${GROUND-96}" fill="#b42e1c"/>
+    <path d="M140 96 Q400 52 660 96 L660 128 Q400 86 140 128Z" fill="#c8341f"/><path d="M150 100 Q400 60 650 100" stroke="#e2a62b" stroke-width="2" fill="none"/>
+    <text x="400" y="110" text-anchor="middle" fill="#ffe3a0" font-family="Noto Serif TC,serif" font-weight="900" font-size="24" letter-spacing="6">南洋觀光美食街</text></g>`;
+  h+=`<g id="lanterns" class="tr"><path d="M0 168 Q400 222 800 168" stroke="#2a2220" stroke-width="1.5" fill="none"/>${Array.from({length:15},(_,i)=>{const x=24+i*54,y=172+Math.sin(i/14*Math.PI)*30;
+    return `<g><circle cx="${x}" cy="${y+12}" r="22" fill="url(#glow)" class="halo"/><line x1="${x}" y1="${y-4}" x2="${x}" y2="${y}" stroke="#2a2220"/><ellipse cx="${x}" cy="${y+12}" rx="10" ry="13" fill="${i%3===1?'#e2a62b':'#d9412b'}"/><rect x="${x-6}" y="${y-2}" width="12" height="3" fill="#2a2220"/><rect x="${x-6}" y="${y+24}" width="12" height="3" fill="#2a2220"/><path d="M${x} ${y+27} v8" stroke="#e2a62b" stroke-width="2"/></g>`}).join('')}</g>`;
+  // ---- 潑水
+  h+=`<g id="water" class="tr">${Array.from({length:34},(_,i)=>{const x=30+((i*67)%740),y0=GROUND+10+(i%5)*6,y1=GROUND-90+(i%7)*10,d=(1+(i%4)*.25).toFixed(2);
+    return `<path d="M0 -6 Q4 0 0 4 Q-4 0 0 -6Z" fill="#5fc0e8" transform="translate(${x} ${y0})"><animateTransform attributeName="transform" type="translate" values="${x} ${y0};${x+(i%3-1)*14} ${y1};${x+(i%3-1)*26} ${y0}" dur="${d}s" repeatCount="indefinite"/></path>`}).join('')}</g>`;
+  h+=`<g id="folk"></g>`;
+  svg.innerHTML=h;
+  // ---- 人物（扁平插畫）
+  const SKIN=['#e9b48f','#d39a72','#c7895f','#f0c7a4'],HAIR=['#1f1612','#2c211c','#4a3426','#bbb'];
+  const TOP=['#1d6b55','#c8341f','#e2a62b','#4a6fa5','#f4ece4','#7a3a5a','#5a7a5a','#d98ab0'];
+  const LONGYI=['#6a2f5a','#2f4a6a','#7a4a20','#3a5a3a'];
+  function person(i,o){const sk=SKIN[i%4],hc=HAIR[o.old?3:i%3],tp=TOP[i%TOP.length],lg=LONGYI[i%4];
+    let g=`<ellipse cx="0" cy="2" rx="13" ry="3" fill="#000" opacity=".18"/>`;
+    if(o.longyi){g+=`<path d="M-9 -30 L9 -30 L11 0 L-11 0Z" fill="${lg}"/><path d="M-10 -12 H10" stroke="#fff" stroke-opacity=".35" stroke-width="2"/><path d="M-10 -6 H11" stroke="#000" stroke-opacity=".15" stroke-width="2"/>`}
+    else{g+=`<path class="leg l" d="M-5 -30 L-6 0" stroke="#3a3430" stroke-width="6" stroke-linecap="round"/><path class="leg r" d="M5 -30 L6 0" stroke="#3a3430" stroke-width="6" stroke-linecap="round"/>`}
+    g+=`<path d="M-11 -30 Q-12 -54 0 -56 Q12 -54 11 -30 Z" fill="${tp}"/>`;
+    g+=`<path d="M-11 -50 Q-17 -40 -14 -30" stroke="${tp}" stroke-width="6" stroke-linecap="round" fill="none"/><path d="M11 -50 Q17 -40 14 -30" stroke="${tp}" stroke-width="6" stroke-linecap="round" fill="none"/>`;
+    g+=`<circle cx="-14" cy="-29" r="3" fill="${sk}"/><circle cx="14" cy="-29" r="3" fill="${sk}"/>`;
+    g+=`<rect x="-3" y="-60" width="6" height="6" fill="${sk}"/><circle cx="0" cy="-67" r="9" fill="${sk}"/>`;
+    if(o.hat)g+=`<path d="M-17 -66 L0 -82 L17 -66Z" fill="#d9b66a"/><path d="M-17 -66 H17" stroke="#b8954a" stroke-width="1.5"/>`;
+    else if(o.long)g+=`<path d="M-10 -66 Q-11 -78 0 -78 Q11 -78 10 -66 L11 -54 Q9 -60 8 -66 Q0 -72 -8 -66 Q-9 -60 -11 -54Z" fill="${hc}"/>`;
+    else g+=`<path d="M-9.5 -67 Q-10 -78 0 -78 Q10 -78 9.5 -67 Q6 -73 0 -73 Q-6 -73 -9.5 -67Z" fill="${hc}"/>`;
+    if(o.bowl)g+=`<path d="M8 -46 h16 q-2 9 -8 9 q-6 0 -8 -9z" fill="#c9ccd0"/>`;
+    if(o.bag)g+=`<rect x="10" y="-34" width="11" height="13" rx="2" fill="#7a5a3a"/><path d="M11 -34 q4 -8 8 0" stroke="#7a5a3a" stroke-width="1.5" fill="none"/>`;
+    return g}
+  const fg=svg.querySelector('#folk'),folk=[];
+  for(let i=0;i<22;i++){const o={longyi:i%3===0,long:i%4===1,bag:i%5===2,bowl:false,hat:false};
+    const g=document.createElementNS('http://www.w3.org/2000/svg','g');g.setAttribute('class','fig');
+    g.innerHTML=`<g class="body" style="animation-delay:${-(i%7)*0.3}s">${person(i,o)}</g>`;g.dataset.i=i;g._o=o;fg.appendChild(g);folk.push(g)}
+  const S=[
+    {yr:'1960 年代以前',note:'只有 3 戶緬甸人',filt:'sepia(.75) saturate(.8)',sky:['#c9dbe0','#f3e6cc'],sun:[120,90,'#fff4d0'],show:{fields:1,old:1},n:3,hat:1,night:0},
+    {yr:'1960–70 年代',note:'緬甸華僑移入、落地生根',filt:'sepia(.45)',sky:['#a9d3ea','#efe3c8'],sun:[260,60,'#fff4d0'],show:{fields:.6,old:1,mid:1,factory:1,poles:1},n:9,hat:0,night:0},
+    {yr:'1997–1999',note:'首屆中和緬甸潑水節',filt:'sepia(.12)',sky:['#86c6ee','#e7f3f8'],sun:[400,50,'#fffbe6'],show:{shops:1,poles:1,water:1,motos:1},n:18,hat:0,night:0,bowl:1},
+    {yr:'2010–2011',note:'南洋觀光美食街・中和點燈文化節',filt:'none',sky:['#3b3f73','#e9956a'],sun:[690,250,'#ffb36b'],show:{shops:1,poles:1,arch:1,lanterns:1,motos:1},n:20,hat:0,night:1},
+    {yr:'2025',note:'華新街及周遭約 1–2 萬名緬甸華僑',filt:'none',sky:['#1d2450','#5a4a7a'],sun:[690,70,'#f3efe0'],show:{shops:1,poles:1,arch:1,lanterns:1,motos:1},n:22,hat:0,night:1}
+  ];
+  const IDS=['fields','old','mid','factory','poles','shops','arch','lanterns','water','motos'];
+  function state(i){const s=S[i];document.getElementById('stage').dataset.s=i;svg.style.filter=s.filt;
+    svg.querySelector('#sk1').setAttribute('stop-color',s.sky[0]);svg.querySelector('#sk2').setAttribute('stop-color',s.sky[1]);
+    const sun=svg.querySelector('#sun');sun.setAttribute('cx',s.sun[0]);sun.setAttribute('cy',s.sun[1]);sun.setAttribute('fill',s.sun[2]);
+    IDS.forEach(id=>{const el=svg.querySelector('#'+id);el.style.opacity=s.show[id]||0});
+    svg.querySelectorAll('.win').forEach(w=>w.style.filter=s.night?'brightness(1.25) sepia(.6) saturate(2.2) hue-rotate(-10deg)':'none');
+    svg.querySelector('.clouds').style.opacity=s.night?.25:.85;
+    folk.forEach((g,k)=>{const on=k<s.n,x=30+rnd(k,i)*740,y=GROUND+14+rnd(k,i+7)*40,sc=(.8+((y-GROUND)/40)*.35).toFixed(2);
+      g.style.transform=`translate(${x}px,${y}px) scale(${sc})`;g.style.opacity=on?1:0;
+      const want={hat:!!s.hat&&k<3,bowl:!!s.bowl&&k%2===0};
+      if(want.hat!==g._o.hat||want.bowl!==g._o.bowl){Object.assign(g._o,want);g.firstChild.innerHTML=person(k,g._o)}});
+    // 依景深排序：越下面越前面
+    folk.slice().sort((a,b)=>parseFloat(a.style.transform.split(',')[1])-parseFloat(b.style.transform.split(',')[1])).forEach(g=>fg.appendChild(g));
+    document.getElementById('hudyr').textContent=s.yr;document.getElementById('hudwho').textContent=s.note;
+  }
+  state(0);
+  const steps=[...document.querySelectorAll('#day .step')];steps[0].classList.add('on');
+  if('IntersectionObserver' in window){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){steps.forEach(x=>x.classList.toggle('on',x===e.target));state(+e.target.dataset.s)}}),{rootMargin:'-45% 0px -45% 0px'});steps.forEach(x=>io.observe(x))}
+})();
+
+/* ---------- 關鍵字介紹 ---------- */
+const KW={
+ tea:{t:"緬甸奶茶",en:"Burmese Milk Tea",img:`<svg viewBox="0 0 320 220" aria-hidden="true"><rect width="320" height="220" fill="#f3e3cf"/><circle cx="250" cy="50" r="60" fill="#e8cfb0"/><ellipse cx="160" cy="190" rx="90" ry="14" fill="#d9c2a5"/><ellipse cx="160" cy="186" rx="80" ry="11" fill="#fff"/><path d="M118 70 L126 182 Q160 192 194 182 L202 70Z" fill="#fff" opacity=".55"/><path d="M121 96 L126 182 Q160 192 194 182 L199 96Z" fill="#b97a4a"/><path d="M121 96 Q160 104 199 96 L199 108 Q160 116 121 108Z" fill="#e8c9a0"/><ellipse cx="160" cy="70" rx="42" ry="7" fill="none" stroke="#fff" stroke-width="2"/><path d="M146 58 q8 -16 0 -32 M170 58 q8 -16 0 -32" stroke="#fff" stroke-width="3" fill="none" opacity=".7"/><rect x="226" y="150" width="40" height="34" rx="4" fill="#f8f4ec" stroke="#d6c4ac"/><text x="246" y="172" text-anchor="middle" font-size="11" fill="#8a6a4a" font-family="Noto Sans TC,sans-serif">煉乳</text></svg>`,
+  d:"緬甸奶茶是緬甸相當普遍的日常飲品，以濃郁紅茶為基底，加入煉乳或奶精調製，茶香與奶香濃厚，口味通常偏甜。緬甸人習慣在茶館喝茶、聊天、交朋友，所以奶茶不只是飲料，也是當地生活文化的代表。"},
+ soup:{t:"魚湯麵",en:"Mohinga",img:`<svg viewBox="0 0 320 220" aria-hidden="true"><rect width="320" height="220" fill="#f6dfcf"/><ellipse cx="160" cy="150" rx="122" ry="40" fill="#d9b7a0"/><path d="M40 118 Q44 196 160 198 Q276 196 280 118Z" fill="#fff"/><path d="M40 118 Q44 196 160 198 Q276 196 280 118Z" fill="none" stroke="#2f6a8a" stroke-width="4" stroke-dasharray="2 10"/><ellipse cx="160" cy="118" rx="120" ry="30" fill="#c9782f"/><ellipse cx="160" cy="118" rx="108" ry="24" fill="#d9883a"/>${Array.from({length:10},(_,i)=>`<path d="M${70+i*18} ${106+(i%3)*4} q10 10 20 0 q10 -10 20 0" stroke="#f6ead2" stroke-width="3" fill="none"/>`).join('')}<ellipse cx="128" cy="112" rx="18" ry="13" fill="#fff"/><circle cx="128" cy="112" r="7" fill="#f2b632"/><ellipse cx="196" cy="114" rx="18" ry="13" fill="#fff"/><circle cx="196" cy="114" r="7" fill="#f2b632"/><rect x="150" y="96" width="30" height="16" rx="4" fill="#c99a4a" transform="rotate(-12 165 104)"/>${[0,1,2,3,4].map(i=>`<path d="M${100+i*30} ${126-(i%2)*6} l6 -6 l6 6 l-6 3z" fill="#4f9a3a"/>`).join('')}</svg>`,
+  d:"魚湯麵被視為緬甸的國民美食，以魚肉、魚骨熬製湯底，加入香茅、薑、洋蔥等香料，有些還會加入香蕉樹莖和鷹嘴豆粉，讓湯頭更濃郁。搭配米線或米粉食用，常加入水煮蛋、炸豆餅和香菜。在緬甸，它最常出現在早餐桌上。"},
+ mixian:{t:"雲南米干",en:"Yunnan Rice Noodles",img:`<svg viewBox="0 0 320 220" aria-hidden="true"><rect width="320" height="220" fill="#dfeee6"/><path d="M40 112 Q44 196 160 198 Q276 196 280 112Z" fill="#f4ece4"/><path d="M60 170 H260" stroke="#1d6b55" stroke-width="5" opacity=".6"/><ellipse cx="160" cy="112" rx="120" ry="30" fill="#e9d9a8"/><ellipse cx="160" cy="112" rx="108" ry="24" fill="#f3e6bd"/>${Array.from({length:7},(_,i)=>`<rect x="${78+i*24}" y="${96+(i%2)*8}" width="18" height="30" rx="3" fill="#fffaf0" transform="rotate(${(i%3-1)*14} ${87+i*24} 110)"/>`).join('')}${[0,1,2].map(i=>`<ellipse cx="${118+i*40}" cy="${104+(i%2)*6}" rx="15" ry="8" fill="#c98a6a"/>`).join('')}${Array.from({length:12},(_,i)=>`<path d="M${84+i*13} ${118+(i%3)*3} l10 -6" stroke="#3f8a3a" stroke-width="3" stroke-linecap="round"/>`).join('')}<path d="M232 60 L290 30" stroke="#8a5a3a" stroke-width="5" stroke-linecap="round"/><path d="M226 68 L286 42" stroke="#8a5a3a" stroke-width="5" stroke-linecap="round"/></svg>`,
+  d:"雲南米干是雲南地區的傳統米製料理，以米漿蒸製後切成條狀，口感柔軟滑順，帶著淡淡米香。常見吃法是搭配雞湯或豬骨湯，加入肉片、韭菜、酸菜和豆芽，也有乾拌或酸辣口味。早期移居台灣的緬甸華僑不少有雲南背景，米干因此成為華新街的代表美食。"},
+ water:{t:"潑水節",en:"Thingyan",img:`<svg viewBox="0 0 320 220" aria-hidden="true"><rect width="320" height="220" fill="#d6eef9"/><circle cx="60" cy="50" r="30" fill="#fff3c0"/>${Array.from({length:28},(_,i)=>`<path d="M0 -8 Q5 0 0 5 Q-5 0 0 -8Z" fill="#3fa9dc" transform="translate(${40+((i*53)%240)} ${30+((i*37)%110)}) scale(${(1+(i%3)*.4).toFixed(1)})"/>`).join('')}<path d="M90 160 Q160 70 230 150" stroke="#5fc0e8" stroke-width="10" fill="none" stroke-linecap="round" opacity=".7"/><path d="M200 168 h74 q-6 30 -37 30 q-31 0 -37 -30z" fill="#c9ccd0"/><ellipse cx="237" cy="168" rx="37" ry="7" fill="#9fdcf5"/>${[0,1,2,3,4,5].map(i=>`<circle cx="${40+i*12}" cy="${176+(i%2)*8}" r="6" fill="#f2c12e"/>`).join('')}<path d="M40 190 Q70 160 104 186" stroke="#4f8a3a" stroke-width="3" fill="none"/></svg>`,
+  d:"潑水節（Thingyan）是緬甸最重要的傳統節慶，也是緬甸的新年，通常在每年 4 月中旬舉行。人們互相潑水，象徵洗去過去一年的不順與污穢、迎接新的一年，也會到寺廟祈福、布施、跳傳統歌舞、敬老。華新街的潑水節在 1997 年由緬華社群自發舉辦，隔年起由中和市公所擴大辦理。"},
+ light:{t:"點燈節",en:"Thadingyut",img:`<svg viewBox="0 0 320 220" aria-hidden="true"><defs><radialGradient id="kwglow"><stop offset="0" stop-color="#ffd27a"/><stop offset="1" stop-color="#ffd27a" stop-opacity="0"/></radialGradient></defs><rect width="320" height="220" fill="#1f2350"/><circle cx="260" cy="44" r="22" fill="#f6f0d8"/><path d="M0 170 H320 V220 H0Z" fill="#2a2440"/><path d="M110 170 L160 70 L210 170Z" fill="#c9a24a"/><path d="M150 90 L160 54 L170 90" fill="#e8c46a"/>${Array.from({length:11},(_,i)=>`<g><circle cx="${20+i*28}" cy="176" r="16" fill="url(#kwglow)"/><path d="M${12+i*28} 182 h16 l-3 7 h-10z" fill="#c98a4a"/><path d="M${20+i*28} 168 q4 7 0 12 q-4 -5 0 -12z" fill="#ffcc4a"/></g>`).join('')}${[60,260].map(x=>`<g><line x1="${x}" y1="0" x2="${x}" y2="80" stroke="#888"/><circle cx="${x}" cy="96" r="30" fill="url(#kwglow)"/><ellipse cx="${x}" cy="96" rx="14" ry="18" fill="#e2553f"/></g>`).join('')}</svg>`,
+  d:"光明點燈節（Thadingyut）是緬甸重要的佛教節慶，在緬曆七月月圓時舉行，約在國曆 9 至 10 月。傳說佛陀到忉利天為母親說法後返回人間，人們點燈迎接，後來發展成點燈祈福的傳統。節慶期間，寺廟、住家和街道都會點亮燈火，人們也向父母、長輩和師長表達感謝與敬意。"}
+};
+(function(){const box=document.getElementById('kwbox'),body=document.getElementById('kwbody');let last=null;
+  document.querySelectorAll('[data-kw]').forEach(b=>b.onclick=()=>{const k=KW[b.dataset.kw];last=b;
+    body.innerHTML=`<div class="kw-img">${k.img}</div><div class="kw-txt"><p class="eyebrow">${k.en}</p><h3 id="kwtitle">${k.t}</h3><p>${k.d}</p><p class="note">插畫示意，之後可換成實拍照片。資料：小組整理。</p></div>`;
+    box.hidden=false;document.getElementById('kwclose').focus()});
+  const close=()=>{box.hidden=true;if(last)last.focus()};
+  document.getElementById('kwclose').onclick=close;
+  box.addEventListener('click',e=>{if(e.target===box)close()});
+  document.addEventListener('keydown',e=>{if(!box.hidden&&e.key==='Escape')close()});
+})();
+
+/* ---------- 人口長條圖 ---------- */
+(function(){const el=document.getElementById('popbars');if(!el)return;
+  const D=[{n:'台灣',v:16,l:'約 16 萬人'},{n:'新北市',v:8,l:'約 8 萬人'},{n:'中和',v:4,l:'約 4 萬人'},{n:'華新街及周遭',v:1,v2:2,l:'約 1–2 萬人'}];
+  el.innerHTML=D.map(d=>`<div class="pb-row"><span class="pb-name">${d.n}</span><span class="pb-track" title="${d.n}：${d.l}">
+    <i class="pb-bar" style="--w:${d.v/16*100}%"></i>${d.v2?`<i class="pb-range" style="--l:${d.v/16*100}%;--w:${(d.v2-d.v)/16*100}%"></i>`:''}</span><b class="pb-val">${d.l}</b></div>`).join('');
+  const go=()=>el.classList.add('grow');
+  if('IntersectionObserver' in window){new IntersectionObserver((es,o)=>es.forEach(e=>{if(e.isIntersecting){go();o.disconnect()}}),{threshold:.3}).observe(el)}else go();
+})();
+
+/* ---------- 遷徙路線 ---------- */
+(function(){const g=document.getElementById('dotland'),NS='http://www.w3.org/2000/svg';
+  const blobs=[[150,190,110,95],[655,140,38,75]];
+  blobs.forEach(([cx,cy,rx,ry])=>{for(let x=cx-rx;x<=cx+rx;x+=12)for(let y=cy-ry;y<=cy+ry;y+=12){const d=((x-cx)/rx)**2+((y-cy)/ry)**2+Math.sin(x*.07)*Math.cos(y*.09)*.25;
+    if(d<1){const c=document.createElementNS(NS,'circle');c.setAttribute('cx',x);c.setAttribute('cy',y);c.setAttribute('r',2.6);g.appendChild(c)}}});
+  const r=document.getElementById('route');
+  if('IntersectionObserver' in window){new IntersectionObserver((es,o)=>es.forEach(e=>{if(e.isIntersecting){r.classList.remove('play');void r.offsetWidth;r.classList.add('play')}}),{threshold:.4}).observe(r)}
+})();
+
+/* ---------- 動態效果 ---------- */
+const RM=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+// 大標題：招牌般掉落、持續搖擺、輪流翻面換色、跟著滑鼠閃避
+(function(){const h=document.getElementById('h1');let k=0;const chars=[];
+  [...h.childNodes].forEach(nd=>{if(nd.nodeType!==3)return;const f=document.createDocumentFragment();
+    [...nd.textContent].forEach(c=>{const s=document.createElement('span');s.className='ch';s.textContent=c;s.style.setProperty('--d',(k++*0.09)+'s');f.appendChild(s);if(c!=='，')chars.push(s)});
+    nd.replaceWith(f)});
+  h.insertAdjacentHTML('beforeend','<svg class="brush" viewBox="0 0 400 18" preserveAspectRatio="none" aria-hidden="true"><path d="M4 12 C 90 2, 180 16, 260 8 S 370 4, 396 10"/></svg>');
+  if(RM)return;
+  // 「從異鄉」與「到家鄉」兩種顏色輪流翻面
+  const PAL=[['red','red','red','jade','jade','jade'],['jade','jade','jade','red','red','red'],['gold','red','jade','gold','red','jade'],[]];
+  let round=0;
+  function cycle(){const pal=PAL[round%PAL.length];
+    chars.forEach((c,i)=>setTimeout(()=>{c.classList.toggle('flip');c.classList.remove('red','jade','gold');if(pal[i])c.classList.add(pal[i])},i*110));
+    round++}
+  setTimeout(()=>{cycle();setInterval(cycle,3600)},2400);
+  // 滑鼠靠近時字會閃開
+  const hero=document.querySelector('.hero');
+  hero.addEventListener('pointermove',e=>{chars.forEach(c=>{const r=c.getBoundingClientRect(),dx=r.left+r.width/2-e.clientX,dy=r.top+r.height/2-e.clientY,d=Math.hypot(dx,dy);
+    const f=Math.max(0,1-d/160)*22;c.style.translate=d?`${dx/d*f}px ${dy/d*f}px`:''})});
+  hero.addEventListener('pointerleave',()=>chars.forEach(c=>c.style.translate=''));
+  // 點標題：全部字一起跳一下
+  h.style.cursor='pointer';h.addEventListener('click',()=>chars.forEach((c,i)=>setTimeout(()=>{c.animate([{scale:1},{scale:1.35},{scale:1}],{duration:450,easing:'cubic-bezier(.3,1.6,.5,1)'})},i*50)));
+})();
+// 奶茶招牌冒煙
+(function(){const box=document.getElementById('signs'),tea=box.children[2];
+  for(let i=0;i<3;i++){const s=document.createElement('span');s.className='steam';box.appendChild(s);s.style.animationDelay=(i*1.05)+'s';
+    const place=()=>{s.style.left=(tea.offsetLeft+tea.offsetWidth/2-8+(i-1)*9)+'px';s.style.top=(tea.offsetTop+tea.offsetHeight-4)+'px'};
+    place();window.addEventListener('resize',place)}
+  // 招牌跟著滑鼠輕微擺動
+  if(!RM)box.addEventListener('pointermove',e=>{const r=box.getBoundingClientRect(),dx=(e.clientX-r.left)/r.width-.5;
+    [...box.querySelectorAll('.sign')].forEach((s,i)=>{s.style.translate=`${dx*(8+i*3)}px 0`})});
+})();
+// 跑馬燈
+(function(){const w=["緬甸奶茶","魚湯麵","雲南米干","潑水節","點燈節","清真小吃","南洋雜貨","豌豆粉","椰汁雞麵","茶葉沙拉"];
+  const html=w.map(x=>`<span>${x}</span>`).join('');document.getElementById('ticker').innerHTML=html+html})();
+// 打字機
+let typeTimer=null;
+function type(el,text){clearInterval(typeTimer);if(RM){el.textContent=text;return}
+  let i=0;el.innerHTML='<span class="cur"></span>';const cur=el.firstChild;
+  typeTimer=setInterval(()=>{cur.before(text[i++]);if(i>=text.length){clearInterval(typeTimer);setTimeout(()=>cur.remove(),900)}},28)}
+// 潑水祝福
+const cv=document.getElementById('splash'),cx=cv.getContext('2d');let drops=[],raf=null;
+function splash(){if(RM)return;cv.width=innerWidth;cv.height=innerHeight;
+  for(let i=0;i<90;i++)drops.push({x:innerWidth*(.2+Math.random()*.6),y:innerHeight+10,vx:(Math.random()-.5)*9,vy:-(10+Math.random()*12),r:2+Math.random()*4,a:1});
+  if(!raf)loop()}
+function loop(){cx.clearRect(0,0,cv.width,cv.height);
+  drops.forEach(d=>{d.vy+=.45;d.x+=d.vx;d.y+=d.vy;d.a-=.008;cx.globalAlpha=Math.max(d.a,0);cx.fillStyle='#4fb3d9';
+    cx.beginPath();cx.ellipse(d.x,d.y,d.r*.7,d.r,0,0,Math.PI*2);cx.fill()});
+  drops=drops.filter(d=>d.a>0&&d.y<innerHeight+40);
+  if(drops.length)raf=requestAnimationFrame(loop);else{raf=null;cx.clearRect(0,0,cv.width,cv.height)}}
+
+/* ---------- 環境聲（合成：街道底噪＋遠處叫賣般的音調） ---------- */
+let ctx=null,nodes=[];const sb=document.getElementById('soundBtn');
+sb.onclick=()=>{
+  if(ctx){nodes.forEach(n=>{try{n.stop()}catch(e){}});ctx.close();ctx=null;nodes=[];sb.setAttribute('aria-pressed','false');return}
+  try{
+    ctx=new (window.AudioContext||window.webkitAudioContext)();
+    const len=ctx.sampleRate*2,buf=ctx.createBuffer(1,len,ctx.sampleRate),d=buf.getChannelData(0);
+    let last=0;for(let i=0;i<len;i++){last=(last+0.02*(Math.random()*2-1))/1.02;d[i]=last*3}
+    const src=ctx.createBufferSource();src.buffer=buf;src.loop=true;
+    const f=ctx.createBiquadFilter();f.type='lowpass';f.frequency.value=900;
+    const g=ctx.createGain();g.gain.value=.25;src.connect(f).connect(g).connect(ctx.destination);src.start();nodes.push(src);
+    const bell=()=>{if(!ctx)return;const o=ctx.createOscillator(),gg=ctx.createGain();o.type='sine';
+      o.frequency.value=[660,784,880][Math.floor(Math.random()*3)];gg.gain.setValueAtTime(.0001,ctx.currentTime);
+      gg.gain.exponentialRampToValueAtTime(.05,ctx.currentTime+.02);gg.gain.exponentialRampToValueAtTime(.0001,ctx.currentTime+1.6);
+      o.connect(gg).connect(ctx.destination);o.start();o.stop(ctx.currentTime+1.7);setTimeout(bell,3000+Math.random()*5000)};
+    setTimeout(bell,1500);sb.setAttribute('aria-pressed','true');
+  }catch(e){sb.textContent='此裝置無法播放'}
+};
+</script>
+</body>
+</html>
